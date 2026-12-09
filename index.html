@@ -56,7 +56,7 @@ footer p{margin:0}
   <p class="label" id="field-label">MY FIELD</p>
   <div class="chips" id="fields" role="group" aria-labelledby="field-label"></div>
   <div class="selects">
-    <label>Location<select id="loc"><option value="">Any</option><option>Remote</option><option>New York</option><option>San Francisco</option></select></label>
+    <label>Location<select id="loc"><option value="">Any</option><option>Remote</option><option>New York</option><option>DC-Baltimore</option><option>San Francisco</option><option>Philadelphia</option><option>Other US cities</option></select></label>
     <label>Job family<select id="family"><option value="">Any</option></select></label>
     <label>Experience<select id="level"><option value="">Any</option><option value="Entry">Entry level</option><option value="Experienced">Experienced</option><option value="Leadership">Leadership</option></select></label>
   </div>
@@ -81,13 +81,17 @@ const $ = id => document.getElementById(id);
 const state = Object.fromEntries(new URLSearchParams(location.search));
 let jobs = [];
 
-function inLoc(j, loc) {
+const METROS = [["New York", /new york|brooklyn|manhattan|queens|bronx|\bnyc?\b/],
+  ["San Francisco", /san francisco|\bsf\b|bay area|oakland|palo alto|menlo park/],
+  ["DC-Baltimore", /washington|\bdc\b|baltimore|bethesda|arlington|rockville/],
+  ["Philadelphia", /philadelphia/]];
+function place(j) {
   const w = j.where.toLowerCase();
-  if (loc === "Remote") return w.startsWith("remote");
-  if (loc === "New York") return /new york|brooklyn|manhattan|queens|bronx|\bny\b|nyc/.test(w) && !w.startsWith("remote");
-  if (loc === "San Francisco") return /san francisco|\bsf\b|bay area/.test(w);
-  return true;
+  if (w.startsWith("remote")) return "Remote";
+  const m = METROS.find(([, re]) => re.test(w));
+  return m ? m[0] : "Other US cities";
 }
+function inLoc(j, loc) { return place(j) === loc; }
 function matches(j) {
   return (!state.field || j.fields.includes(state.field) || j.any)
     && (!state.loc || inLoc(j, state.loc))
@@ -138,6 +142,8 @@ $("clear").onclick = () => { for (const k of Object.keys(state)) delete state[k]
 fetch("jobs.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   const order = { true: 0, false: 1 };
   jobs = d.jobs.sort((a, b) => order[a.featured] - order[b.featured] || b.added.localeCompare(a.added) || (b.posted || "").localeCompare(a.posted || ""));
+  const places = new Set(jobs.map(place));
+  [...$("loc").options].forEach(o => { if (o.value && !places.has(o.value)) o.remove(); });  // hide cities with no roles this month
   const fams = [...new Set(jobs.map(j => j.family))].sort();
   for (const f of fams) $("family").append(new Option(f, f));
   const up = new Date(d.updated + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
