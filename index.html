@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What's Next Wednesday: Roles Beyond the Bedside</title>
+<title>What's Next Job Board: Roles Beyond the Bedside</title>
 <meta name="description" content="Non-bedside roles for clinicians, updated every Wednesday by Clinicians In Tech And Business. Filter by your field, location and experience.">
-<meta property="og:title" content="What's Next Wednesday: Roles Beyond the Bedside">
+<meta property="og:title" content="What's Next Job Board: Roles Beyond the Bedside">
 <meta property="og:description" content="Non-bedside roles for clinicians, updated every Wednesday. Filter by your field.">
 <style>
 :root{--ink:#111827;--sub:#4B5563;--line:#E5E7EB;--bg:#F9FAFB;--brand:#4B2E9E;--deep:#2C175B;--lav:#C4A8F7}
@@ -48,7 +48,7 @@ footer p{margin:0}
 <body>
 <header><div class="wrap">
   <p class="eyebrow">CLINICIANS IN TECH AND BUSINESS</p>
-  <h1>What's Next Wednesday</h1>
+  <h1>What's Next Job Board</h1>
   <p class="sub" id="summary">Roles beyond the bedside</p>
 </div></header>
 
@@ -75,9 +75,9 @@ footer p{margin:0}
 </div></footer>
 
 <script>
-// The community interest form's disciplines, in its (alphabetical) order. A chip shows when at least one role names that discipline.
-const FIELDS = ["NP / PA", "Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science", "Medicine", "Mental Health", "Nursing",
-  "Occupational Therapy", "Optometry", "Pharmacy", "Physical Therapy", "Radiology", "Respiratory Therapy", "Social Work", "Speech Pathology"];
+// The community interest form's disciplines. Common ones first, short codes (Emma, Dec 9). A chip shows when at least one role names it.
+const FIELDS = ["RN", "PT", "OT", "SLP", "Social Work", "MD / NP / PA", "Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science",
+  "Mental Health", "Optometry", "Pharmacy", "Radiology", "Respiratory Therapy"];
 const $ = id => document.getElementById(id);
 const state = Object.fromEntries(new URLSearchParams(location.search));
 let jobs = [];

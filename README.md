@@ -1,4 +1,4 @@
-# What's Next Wednesday: community job page
+# What's Next Job Board: community job page
 
 Public page for the Clinicians In Tech And Business community: non-bedside roles for clinicians,
 filterable by field, location, job family and experience.
