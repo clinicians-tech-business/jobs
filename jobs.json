@@ -80,7 +80,7 @@
    "pay": "$144K-$217K",
    "cred": "MD, DO, PA or NP with Epic experience",
    "fields": [
-    "MD / NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Implementation & Customer Success",
@@ -228,7 +228,7 @@
    "pay": "",
    "cred": "MD or DO, 6-8 years experience",
    "fields": [
-    "MD / NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -451,7 +451,7 @@
    "pay": "",
    "cred": "MD or DO, board certified",
    "fields": [
-    "MD / NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Care Management",
@@ -486,7 +486,7 @@
    "cred": "RN, PA or MD, 2+ years CDI",
    "fields": [
     "RN",
-    "MD / NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -504,7 +504,7 @@
    "cred": "RN or MD, 4+ years",
    "fields": [
     "RN",
-    "MD / NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
