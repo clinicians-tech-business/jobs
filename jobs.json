@@ -28,7 +28,7 @@
    "pay": "$71K-$94K",
    "cred": "RN, or a degree in social work or behavioral science",
    "fields": [
-    "RN",
+    "Nursing",
     "Social Work"
    ],
    "any": false,
@@ -46,7 +46,7 @@
    "pay": "$67K-$143K",
    "cred": "RN, 3+ years clinical",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -63,7 +63,7 @@
    "pay": "$90K-$160K",
    "cred": "RN, 5+ years clinical",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Implementation & Customer Success",
@@ -193,7 +193,7 @@
    "pay": "",
    "cred": "RN, LPN or social worker license",
    "fields": [
-    "RN",
+    "Nursing",
     "Social Work"
    ],
    "any": false,
@@ -211,7 +211,7 @@
    "pay": "",
    "cred": "Compact RN, 3+ years clinical",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -245,7 +245,7 @@
    "pay": "$70K-$126K",
    "cred": "RN, 3 years clinical",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -262,7 +262,7 @@
    "pay": "$87K-$161K",
    "cred": "RN, 5+ years experience",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -279,7 +279,7 @@
    "pay": "$78K-$117K",
    "cred": "RN, 2+ years utilization review",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -296,7 +296,7 @@
    "pay": "",
    "cred": "BSN, 5+ years hospice",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -313,7 +313,7 @@
    "pay": "$79K-$106K",
    "cred": "NJ or compact RN, 2 years clinical",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Care Management",
@@ -330,7 +330,7 @@
    "pay": "$63K-$84K",
    "cred": "NJ RN, LPN or social work license",
    "fields": [
-    "RN",
+    "Nursing",
     "Social Work"
    ],
    "any": false,
@@ -348,7 +348,7 @@
    "pay": "$71K-$94K",
    "cred": "RN, or a social work or health science degree",
    "fields": [
-    "RN",
+    "Nursing",
     "Social Work"
    ],
    "any": false,
@@ -366,7 +366,7 @@
    "pay": "$78K-$85K",
    "cred": "RN license",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Care Management",
@@ -383,7 +383,7 @@
    "pay": "$85K-$88K",
    "cred": "RN license",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Care Management",
@@ -417,7 +417,7 @@
    "pay": "",
    "cred": "Compact RN, 3+ years",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Care Management",
@@ -434,7 +434,7 @@
    "pay": "$72K-$109K",
    "cred": "RN, 2 years in a specialty",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Care Management",
@@ -485,7 +485,7 @@
    "pay": "$124K-$205K",
    "cred": "RN, PA or MD, 2+ years CDI",
    "fields": [
-    "RN",
+    "Nursing",
     "Physician / NP / PA"
    ],
    "any": false,
@@ -503,7 +503,7 @@
    "pay": "$68K-$113K",
    "cred": "RN or MD, 4+ years",
    "fields": [
-    "RN",
+    "Nursing",
     "Physician / NP / PA"
    ],
    "any": false,
@@ -521,7 +521,7 @@
    "pay": "",
    "cred": "Compact RN and certified coder, 2+ years",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -538,7 +538,7 @@
    "pay": "$89K-$134K",
    "cred": "RN, 2+ years CDI",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -555,7 +555,7 @@
    "pay": "$134K-$181K",
    "cred": "NY RN, 5+ years in a specialty",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -572,7 +572,7 @@
    "pay": "",
    "cred": "No license needed; RN a plus. 5+ years in health systems",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": true,
    "family": "Implementation & Customer Success",
@@ -589,7 +589,7 @@
    "pay": "$120K-$150K",
    "cred": "MHA, MPH, MBA or MSN",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": true,
    "family": "Implementation & Customer Success",
@@ -638,7 +638,7 @@
    "pay": "$125K-$201K",
    "cred": "NY RN, BSN, 2-3 years nursing",
    "fields": [
-    "RN"
+    "Nursing"
    ],
    "any": false,
    "family": "Clinical Research",
