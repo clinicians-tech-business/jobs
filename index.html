@@ -57,8 +57,8 @@ footer p{margin:0}
   <div class="chips" id="fields" role="group" aria-labelledby="field-label"></div>
   <div class="selects">
     <label>Location<select id="loc"><option value="">Any</option><option>Remote</option><option>New York</option><option>DC-Baltimore</option><option>San Francisco</option><option>Philadelphia</option><option>Other US cities</option></select></label>
-    <label>Job family<select id="family"><option value="">Any</option></select></label>
-    <label>Experience<select id="level"><option value="">Any</option><option value="Entry">Entry level</option><option value="Experienced">Experienced</option><option value="Leadership">Leadership</option></select></label>
+    <label>Job Family<select id="family"><option value="">Any</option></select></label>
+    <label>Experience<select id="level"><option value="">Any</option><option value="Entry">Entry Level</option><option value="Experienced">Experienced</option><option value="Leadership">Leadership</option></select></label>
   </div>
 </div></section>
 
@@ -71,12 +71,13 @@ footer p{margin:0}
 <footer><div class="wrap">
   <p>Roles stay on this page for 30 days. Pay and requirements come from each posting; check the posting before you apply.</p>
   <p>Roles marked <span class="badge" style="margin:0">This week</span> are in this Wednesday's post. "Open to other backgrounds" means the posting doesn't require one specific license.</p>
-  <p>Hiring or know a role we should share? <a href="https://lnkd.in/g_XSYEUY">Follow our LinkedIn page</a> or <a href="https://lnkd.in/gVCVq925">join our WhatsApp community</a>.</p>
+  <p>Hiring or know a role we should share? <a href="https://lnkd.in/g_XSYEUY">Follow our LinkedIn page</a> and <a href="https://lnkd.in/gVCVq925">join our WhatsApp community</a>.</p>
 </div></footer>
 
 <script>
-const FIELDS = ["PT", "OT", "SLP", "RN", "Social Work", "MD / NP / PA", "Pharmacist", "Dietitian", "Respiratory", "Behavioral health"];
-const CORE = new Set(["PT", "OT", "SLP", "RN", "Social Work", "MD / NP / PA"]);
+// The community interest form's disciplines, in its (alphabetical) order. A chip shows when at least one role names that discipline.
+const FIELDS = ["NP / PA", "Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science", "Medicine", "Mental Health", "Nursing",
+  "Occupational Therapy", "Optometry", "Pharmacy", "Physical Therapy", "Radiology", "Respiratory Therapy", "Social Work", "Speech Pathology"];
 const $ = id => document.getElementById(id);
 const state = Object.fromEntries(new URLSearchParams(location.search));
 let jobs = [];
@@ -103,7 +104,7 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 function renderChips() {
   const box = $("fields"); box.textContent = "";
   const present = new Set(jobs.flatMap(j => j.fields));
-  ["", ...FIELDS.filter(f => CORE.has(f) || present.has(f))].forEach(f => {
+  ["", ...FIELDS.filter(f => present.has(f))].forEach(f => {
     const b = el("button", "chip", f || "All");
     b.type = "button"; b.setAttribute("aria-pressed", String((state.field || "") === f));
     b.onclick = () => { set("field", f); };
