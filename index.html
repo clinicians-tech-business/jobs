@@ -75,9 +75,10 @@ footer p{margin:0}
 </div></footer>
 
 <script>
-// The community interest form's disciplines. Common ones first, short codes (Emma, Dec 9). A chip shows when at least one role names it.
-const FIELDS = ["Nursing", "PT", "OT", "SLP", "Social Work", "Physician / NP / PA", "Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science",
-  "Mental Health", "Optometry", "Pharmacy", "Radiology", "Respiratory Therapy"];
+// The community interest form's disciplines, alphabetical, with OT, PT and SLP kept together (Emma, Dec 9).
+// A button shows only when at least one role names that discipline.
+const FIELDS = ["Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science", "Mental Health", "Nursing", "OT", "PT", "SLP",
+  "Optometry", "Pharmacy", "Physician / NP / PA", "Radiology", "Respiratory Therapy", "Social Work"];
 const $ = id => document.getElementById(id);
 const state = Object.fromEntries(new URLSearchParams(location.search));
 let jobs = [];
