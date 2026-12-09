@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's Next Wednesday: Roles Beyond the Bedside</title>
+<meta name="description" content="Non-bedside roles for clinicians, updated every Wednesday by Clinicians In Tech And Business. Filter by your field, location and experience.">
+<meta property="og:title" content="What's Next Wednesday: Roles Beyond the Bedside">
+<meta property="og:description" content="Non-bedside roles for clinicians, updated every Wednesday. Filter by your field.">
+<style>
+:root{--ink:#111827;--sub:#4B5563;--line:#E5E7EB;--bg:#F9FAFB;--brand:#4B2E9E;--deep:#2C175B;--lav:#C4A8F7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:760px;margin:0 auto}
+header{background:var(--deep);color:#fff}
+header .wrap{padding:28px 20px 22px;display:flex;flex-direction:column;gap:6px}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--lav)}
+h1{margin:0;font-size:28px;line-height:1.2}
+.sub{margin:0;font-size:15px;color:#DDD3F7}
+.filters{background:#fff;border-bottom:1px solid var(--line)}
+.filters .wrap{padding:16px 20px;display:flex;flex-direction:column;gap:12px}
+.label{margin:0;font-size:12px;font-weight:600;color:var(--sub);letter-spacing:.03em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid #D1D5DB;background:#fff;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.selects label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--sub)}
+select{min-height:40px;border:1px solid #D1D5DB;border-radius:8px;background:#fff;font:inherit;font-size:14px;color:var(--ink);padding:0 8px;width:100%}
+.count{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px 8px;font-size:14px;color:var(--sub)}
+.count button{background:none;border:0;color:var(--brand);font:inherit;font-size:14px;cursor:pointer;padding:8px 0}
+ul{list-style:none;margin:0;padding:0;background:#fff;border-top:1px solid var(--line)}
+li{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px}
+.info{display:flex;flex-direction:column;gap:3px;min-width:0}
+.title{margin:0;font-size:16px;font-weight:600;line-height:1.3}
+.meta{margin:0;font-size:14px;color:var(--sub)}
+.cred{margin:0;font-size:13px;font-weight:600;color:var(--brand)}
+.badge{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:10px;background:#EDE7FB;color:var(--deep);font-size:12px;font-weight:600;vertical-align:2px}
+.apply{min-height:44px;flex-shrink:0;display:inline-flex;align-items:center;padding:0 16px;border-radius:8px;background:var(--brand);color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+.apply:hover{background:var(--deep)}
+.empty{padding:32px 20px;text-align:center;color:var(--sub);background:#fff}
+footer .wrap{padding:24px 20px 40px;font-size:14px;color:var(--sub);display:flex;flex-direction:column;gap:8px}
+footer p{margin:0}
+:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+@media (max-width:520px){.selects{grid-template-columns:1fr 1fr}.selects label:last-child{grid-column:span 2}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="eyebrow">CLINICIANS IN TECH AND BUSINESS</p>
+  <h1>What's Next Wednesday</h1>
+  <p class="sub" id="summary">Roles beyond the bedside</p>
+</div></header>
+
+<section class="filters" aria-label="Filters"><div class="wrap">
+  <p class="label" id="field-label">MY FIELD</p>
+  <div class="chips" id="fields" role="group" aria-labelledby="field-label"></div>
+  <div class="selects">
+    <label>Location<select id="loc"><option value="">Any</option><option>Remote</option><option>New York</option><option>San Francisco</option></select></label>
+    <label>Job family<select id="family"><option value="">Any</option></select></label>
+    <label>Experience<select id="level"><option value="">Any</option><option value="Entry">Entry level</option><option value="Experienced">Experienced</option><option value="Leadership">Leadership</option></select></label>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <div class="count"><span id="count" aria-live="polite"></span><button id="clear" hidden>Clear filters</button></div>
+  <ul id="list"></ul>
+  <div class="empty" id="empty" hidden>No roles match these filters. Try a different location or job family.</div>
+</main>
+
+<footer><div class="wrap">
+  <p>Roles stay on this page for 30 days. Pay and requirements come from each posting; check the posting before you apply.</p>
+  <p>Roles marked <span class="badge" style="margin:0">This week</span> are in this Wednesday's post. "Open to other backgrounds" means the posting doesn't require one specific license.</p>
+  <p>Hiring or know a role we should share? <a href="https://lnkd.in/g_XSYEUY">Follow our LinkedIn page</a> or <a href="https://lnkd.in/gVCVq925">join our WhatsApp community</a>.</p>
+</div></footer>
+
+<script>
+const FIELDS = ["PT", "OT", "SLP", "RN", "Social Work", "MD / NP / PA", "Pharmacist", "Dietitian", "Respiratory", "Behavioral health"];
+const CORE = new Set(["PT", "OT", "SLP", "RN", "Social Work", "MD / NP / PA"]);
+const $ = id => document.getElementById(id);
+const state = Object.fromEntries(new URLSearchParams(location.search));
+let jobs = [];
+
+function inLoc(j, loc) {
+  const w = j.where.toLowerCase();
+  if (loc === "Remote") return w.startsWith("remote");
+  if (loc === "New York") return /new york|brooklyn|manhattan|queens|bronx|\bny\b|nyc/.test(w) && !w.startsWith("remote");
+  if (loc === "San Francisco") return /san francisco|\bsf\b|bay area/.test(w);
+  return true;
+}
+function matches(j) {
+  return (!state.field || j.fields.includes(state.field) || j.any)
+    && (!state.loc || inLoc(j, state.loc))
+    && (!state.family || j.family === state.family)
+    && (!state.level || j.level === state.level);
+}
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+function renderChips() {
+  const box = $("fields"); box.textContent = "";
+  const present = new Set(jobs.flatMap(j => j.fields));
+  ["", ...FIELDS.filter(f => CORE.has(f) || present.has(f))].forEach(f => {
+    const b = el("button", "chip", f || "All");
+    b.type = "button"; b.setAttribute("aria-pressed", String((state.field || "") === f));
+    b.onclick = () => { set("field", f); };
+    box.append(b);
+  });
+}
+function render() {
+  renderChips();
+  ["loc", "family", "level"].forEach(k => $(k).value = state[k] || "");
+  const shown = jobs.filter(matches);
+  const list = $("list"); list.textContent = "";
+  for (const j of shown) {
+    const li = el("li"), info = el("div", "info"), t = el("p", "title", j.title);
+    if (j.featured) t.append(el("span", "badge", "This week"));
+    const tags = j.any ? j.cred + " · Open to other backgrounds" : j.cred;
+    info.append(t, el("p", "meta", [j.company, j.where, j.pay || "Pay not listed"].join(" · ")), el("p", "cred", tags));
+    const a = el("a", "apply", "Apply");
+    a.href = j.url; a.target = "_blank"; a.rel = "noopener";
+    a.setAttribute("aria-label", `Apply: ${j.title} at ${j.company} (opens the posting)`);
+    li.append(info, a); list.append(li);
+  }
+  const filtered = Object.values(state).some(Boolean);
+  $("count").textContent = filtered ? `${shown.length} of ${jobs.length} roles match` : `${jobs.length} roles`;
+  $("clear").hidden = !filtered;
+  $("empty").hidden = shown.length > 0;
+}
+function set(k, v) {
+  if (v) state[k] = v; else delete state[k];
+  const q = new URLSearchParams(state).toString();
+  history.replaceState(null, "", q ? "?" + q : location.pathname);
+  render();
+}
+["loc", "family", "level"].forEach(k => $(k).onchange = e => set(k, e.target.value));
+$("clear").onclick = () => { for (const k of Object.keys(state)) delete state[k]; set("x", ""); };
+
+fetch("jobs.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
+  const order = { true: 0, false: 1 };
+  jobs = d.jobs.sort((a, b) => order[a.featured] - order[b.featured] || b.added.localeCompare(a.added) || (b.posted || "").localeCompare(a.posted || ""));
+  const fams = [...new Set(jobs.map(j => j.family))].sort();
+  for (const f of fams) $("family").append(new Option(f, f));
+  const up = new Date(d.updated + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  $("summary").textContent = `${jobs.length} roles beyond the bedside · Updated ${up}`;
+  render();
+}).catch(() => { $("count").textContent = "Couldn't load the roles. Refresh the page to try again."; });
+</script>
+</body>
+</html>
