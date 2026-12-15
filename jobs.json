@@ -1,6 +1,362 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-16",
  "jobs": [
+  {
+   "title": "Telephonic RN Case Manager",
+   "company": "Alignment Healthcare",
+   "where": "Remote, CA",
+   "pay": "$78K-$117K",
+   "cred": "RN, California license, 2+ years clinical",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Anywhere-in-the-US/Telephonic-RN-Case-Manager-Special-Needs-Plan---Remote--California-RN-License-Required---Bilingual-preferred-_R2920-1",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Clinical Manager",
+   "company": "Vynca",
+   "where": "Remote, CA",
+   "pay": "$90K-$125K",
+   "cred": "LCSW or LMFT, California license",
+   "fields": [
+    "Social Work",
+    "Mental Health"
+   ],
+   "any": false,
+   "family": "Leadership",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/vynca/eaa9440f-ff18-4e4a-a4d6-0615aa6d34c1",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "RN Clinical Program Manager",
+   "company": "Mount Sinai Health System",
+   "where": "New York",
+   "pay": "$157K-$193K",
+   "cred": "NYS RN with BSN, staffing experience",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Leadership",
+   "level": "Experienced",
+   "url": "https://careers.mountsinai.org/jobs/3044821",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Clinical Reviewer, RN or LPN",
+   "company": "Acentra Health",
+   "where": "Remote, IN or compact",
+   "pay": "",
+   "cred": "RN or LPN, 2+ years clinical",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "level": "Experienced",
+   "url": "https://careers.acentra.com/jobs/10377",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Medical Director, Utilization Mgmt",
+   "company": "Clover Health",
+   "where": "Remote",
+   "pay": "$242K-$305K",
+   "cred": "Physician, 5+ years clinical",
+   "fields": [],
+   "any": true,
+   "family": "Utilization Review",
+   "level": "Leadership",
+   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469843",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Director, Clinical AI",
+   "company": "Aledade",
+   "where": "Remote",
+   "pay": "$157K-$213K",
+   "cred": "MD or DO (NP, PA, PharmD considered)",
+   "fields": [
+    "Physician / NP / PA",
+    "Pharmacy"
+   ],
+   "any": false,
+   "family": "Leadership",
+   "level": "Leadership",
+   "url": "https://jobs.lever.co/aledade/69b1e45c-901e-4971-9430-91a6a12c45df",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Product Owner, Care Management",
+   "company": "Inovalon",
+   "where": "Remote, $84.5K-$100K",
+   "pay": "",
+   "cred": "RN, PharmD or other clinical credential",
+   "fields": [
+    "Nursing",
+    "Pharmacy"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/Inovalon/f8a5cfb1-8b41-4d14-b711-005f0025e70f",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Research Regulatory Specialist",
+   "company": "Knownwell",
+   "where": "Remote",
+   "pay": "$65K-$80K",
+   "cred": "Nursing or life science degree, GCP",
+   "fields": [],
+   "any": true,
+   "family": "Clinical Research",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/knownwell/638fc015-c1b3-4c29-a5c1-ba2088d7df3f",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Laboratory Technical Supervisor",
+   "company": "Neko Health",
+   "where": "DC, onsite",
+   "pay": "$115K-$140K",
+   "cred": "MLS(ASCP) license, 2+ years lead",
+   "fields": [
+    "Lab Science"
+   ],
+   "any": false,
+   "family": "Other",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/neko-health/74b49fe3-2a8f-4a39-a069-875ea158c007",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Therapy Optimization Specialist",
+   "company": "Inspire Medical Systems",
+   "where": "Remote",
+   "pay": "$125K-$145K",
+   "cred": "Clinical or device background; RT, NP, PA preferred",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Other",
+   "level": "Experienced",
+   "url": "https://job-boards.greenhouse.io/inspiremedicalsystemsinc/jobs/5508101008?gh_jid=5508101008",
+   "posted": "",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Clinical Reviewer - RN",
+   "company": "Acentra Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Active unrestricted RN license, 2+ years of prior utilization management experience",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "url": "https://careers.acentra.com/jobs/8661",
+   "posted": "2026-12-02",
+   "level": "Experienced",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Clinical Reviewer-SCA",
+   "company": "Acentra Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Active LPN, or Social Worker or other clinical license (compact state accepted). RN or SW also need a bachelor's degree",
+   "fields": [
+    "Nursing",
+    "Social Work"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "url": "https://careers.acentra.com/jobs/6330",
+   "posted": "2026-12-03",
+   "level": "Experienced",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "RN Coding Expert",
+   "company": "Acentra Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Active unrestricted RN with a compact state license, certified medical coder, 2+ years clinical",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Documentation & Quality",
+   "url": "https://careers.acentra.com/jobs/6271",
+   "posted": "2026-12-01",
+   "level": "Experienced",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Medical Director, Appeals",
+   "company": "Clover Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "MD or DO with an unrestricted license, board certified, 3+ years clinical",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8470440",
+   "posted": "2026-12-10",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Medical Director, Utilization Management (Inpatient)",
+   "company": "Clover Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "MD or DO with an unrestricted license, board certified, 5+ years clinical",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469696",
+   "posted": "2026-12-10",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Clinical Manager (RN)",
+   "company": "Vynca",
+   "where": "Remote, CA license",
+   "pay": "$90K-$125K",
+   "cred": "Active RN license (California licensure within 6 months of hire), 2+ years people management, 2-3 years care management",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "url": "https://jobs.ashbyhq.com/vynca/26283a31-cf2d-463a-b57e-33edf14b5149",
+   "posted": "2026-12-10",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Clinical Operations Manager",
+   "company": "Chamber Cardio",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Active RN license, 5+ years clinical including 2+ in care management, 2+ years leadership",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Leadership",
+   "url": "https://jobs.ashbyhq.com/chambercardio/81b8c1d7-101d-40c8-9bec-275f6823a7c9",
+   "posted": "2026-12-03",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Director, Care Management & Plan Performance",
+   "company": "Sana Benefits",
+   "where": "Remote",
+   "pay": "$170K-$230K",
+   "cred": "Clinical licensure (RN, NP, PA, MD or DO) and/or an MHA or health plan operations background",
+   "fields": [
+    "Nursing",
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "url": "https://jobs.lever.co/sanabenefits/aa52354f-9361-4f43-9fa5-2226ccbdce59",
+   "posted": "2026-12-04",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Director of CDI",
+   "company": "AKASA",
+   "where": "Remote",
+   "pay": "$150K-$195K",
+   "cred": "RN licensure or equivalent clinical background strongly preferred, inpatient coding or CCS experience",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Documentation & Quality",
+   "url": "https://jobs.ashbyhq.com/akasa/6d7d1cbd-1ce5-48aa-8c81-f993fa1614cb",
+   "posted": "2026-12-01",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Senior Clinical Operations Manager",
+   "company": "Vida Health",
+   "where": "Remote",
+   "pay": "$140K-$155K",
+   "cred": "Healthcare or public health degree, clinical background or active clinical credentials preferred",
+   "fields": [],
+   "any": true,
+   "family": "Leadership",
+   "url": "https://jobs.lever.co/vida/92b522f3-0b56-46e6-96d6-0e28e4797e63",
+   "posted": "2026-12-01",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Associate Medical Director, Utilization Review",
+   "company": "Oscar Health",
+   "where": "New York, NY",
+   "pay": "$233,720-$306,758",
+   "cred": "Board certified MD or DO with an unrestricted license, 6+ years clinical, 1+ year utilization review",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8470894",
+   "posted": "2026-12-09",
+   "level": "Leadership",
+   "added": "2026-12-16",
+   "featured": false
+  },
   {
    "title": "Program Quality Analyst, Monitoring Reviewer",
    "company": "Acentra Health",
@@ -19,7 +375,7 @@
    "url": "https://careers.acentra.com/jobs/8332",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Care Manager, Behavioral Health",
@@ -37,7 +393,7 @@
    "url": "https://bcbsnj.wd5.myworkdayjobs.com/hc/job/Hopewell-NJ---Remote/Care-Manager-I--Specialty-Programs--Behavioral-Health-_2026-0801",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Appeals Nurse Consultant",
@@ -54,7 +410,7 @@
    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Appeals-Nurse-Consultant---Remote_R1094724",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Adoption Consultant",
@@ -71,7 +427,7 @@
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/United-States-of-America---Remote-Based-United-States/Clinical-Adoption-Consultant--Hospital-Patient-Monitoring--Remote-based---National-travel-_595163",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Success Director",
@@ -88,7 +444,7 @@
    "url": "https://jobs.ashbyhq.com/Abridge/6c14cd34-be7b-4f3a-97ba-f58a8c5f41c3",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Associate Clinical Specialist",
@@ -105,7 +461,7 @@
    "url": "https://to.indeed.com/aaq8pl8gzpwk",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Account Manager",
@@ -122,7 +478,7 @@
    "url": "https://jobs.ashbyhq.com/Prompt/43dd8a30-5244-446f-ae32-de724dd8287a",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Therapy Manager",
@@ -139,7 +495,7 @@
    "url": "https://jobs.ashbyhq.com/hellobrightline/cd439377-2177-4312-89c9-fa4f0e72a4ad",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Research Coordinator II",
@@ -154,7 +510,7 @@
    "url": "https://careers.mountsinai.org/jobs/3045125",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Senior Product Manager, EHR",
@@ -169,7 +525,7 @@
    "url": "https://jobs.ashbyhq.com/nabla/64ba6d61-b09d-48cd-bde7-5a2db4b53cb3",
    "posted": "",
    "added": "2026-12-09",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Appeals Professional (U.S Remote)",
@@ -183,24 +539,6 @@
    "level": "Experienced",
    "url": "https://careers.acentra.com/jobs/9618",
    "posted": "2026-12-07",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Clinical Reviewer-SCA",
-   "company": "Acentra",
-   "where": "Remote",
-   "pay": "",
-   "cred": "RN, LPN or social worker license",
-   "fields": [
-    "Nursing",
-    "Social Work"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://careers.acentra.com/jobs/6330",
-   "posted": "2026-12-03",
    "added": "2026-12-09",
    "featured": false
   },
@@ -511,23 +849,6 @@
    "level": "Experienced",
    "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/CDI-Specialist_47140",
    "posted": "2026-12-04",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "RN - Coding Expert (Remote)",
-   "company": "Acentra",
-   "where": "Remote",
-   "pay": "",
-   "cred": "Compact RN and certified coder, 2+ years",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Documentation & Quality",
-   "level": "Entry",
-   "url": "https://careers.acentra.com/jobs/6271",
-   "posted": "2026-12-01",
    "added": "2026-12-09",
    "featured": false
   },
