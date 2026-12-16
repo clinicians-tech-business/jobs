@@ -2,6 +2,74 @@
  "updated": "2026-12-16",
  "jobs": [
   {
+   "title": "Registered Dietitian, Eating Disorders (Eastern time)",
+   "company": "Equip",
+   "where": "Remote, Eastern time",
+   "pay": "$68K-$85K + bonus",
+   "cred": "Licensed RDN; eating disorder experience preferred; virtual care",
+   "fields": [
+    "Dietetics"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/equip/064375d6-ddd5-435b-b972-9a6a792c0c97",
+   "posted": "2026-11-11",
+   "added": "2026-12-16",
+   "featured": true
+  },
+  {
+   "title": "Registered Dietitian, Eating Disorders (Pacific time)",
+   "company": "Equip",
+   "where": "Remote, Pacific time",
+   "pay": "$68K-$85K + bonus",
+   "cred": "Licensed RDN; eating disorder experience preferred; virtual care",
+   "fields": [
+    "Dietetics"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/equip/00a7fe8b-dae5-4de1-b792-d6bb219aacd7",
+   "posted": "2026-08-12",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Registered Dietitian, Eating Disorders (California)",
+   "company": "Equip",
+   "where": "Remote, CA residents",
+   "pay": "$68K-$92K + bonus",
+   "cred": "Licensed RDN living in California; virtual care",
+   "fields": [
+    "Dietetics"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/equip/498b6461-c6da-4b81-ad33-08f3cf53e271",
+   "posted": "2026-10-16",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
+   "title": "Registered Dietitian, Eating Disorders (Washington)",
+   "company": "Equip",
+   "where": "Remote, WA residents",
+   "pay": "$68K-$92K",
+   "cred": "Washington RD license, living in WA; virtual care",
+   "fields": [
+    "Dietetics"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/equip/21d39d4d-5680-4eca-a72c-6de8daca6ce4",
+   "posted": "2026-10-16",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
    "title": "Director of Clinical Product Strategy (MD/DO)",
    "company": "Ro",
    "where": "Remote or New York",
@@ -431,7 +499,7 @@
    "url": "https://apply.workable.com/koda-health/j/DBB334AA13/",
    "posted": "2026-12-15",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Practice Consultant",
