@@ -35,6 +35,9 @@ li{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-co
 .title{margin:0;font-size:16px;font-weight:600;line-height:1.3}
 .meta{margin:0;font-size:14px;color:var(--sub)}
 .cred{margin:0;font-size:13px;font-weight:600;color:var(--brand)}
+.note{margin:12px 20px 0;padding:10px 14px;border-radius:8px;background:#EDE7FB;color:var(--deep);font-size:14px}
+.note p{margin:0}
+.badge.any{background:#E0F2F1;color:#0F5132}
 .badge{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:10px;background:#EDE7FB;color:var(--deep);font-size:12px;font-weight:600;vertical-align:2px}
 .apply{min-height:44px;flex-shrink:0;display:inline-flex;align-items:center;padding:0 16px;border-radius:8px;background:var(--brand);color:#fff;font-size:15px;font-weight:600;text-decoration:none}
 .apply:hover{background:var(--deep)}
@@ -63,6 +66,7 @@ footer p{margin:0}
 </div></section>
 
 <main class="wrap">
+  <div class="note" id="any-note"><p><strong>Any background</strong> roles don't require one specific license, so they show up under every field. If you see that tag, your clinical experience counts and you can apply.</p></div>
   <div class="count"><span id="count" aria-live="polite"></span><button id="clear" hidden>Clear filters</button></div>
   <ul id="list"></ul>
   <div class="empty" id="empty" hidden>No roles match these filters. Try a different location or job family.</div>
@@ -70,15 +74,16 @@ footer p{margin:0}
 
 <footer><div class="wrap">
   <p>Roles stay on this page for 30 days. Pay and requirements come from each posting; check the posting before you apply.</p>
-  <p>Roles marked <span class="badge" style="margin:0">This week</span> are in this Wednesday's post. "Open to other backgrounds" means the posting doesn't require one specific license.</p>
+  <p>Roles marked <span class="badge" style="margin:0">This week</span> are in this Wednesday's post. "Any background" means the posting doesn't require one specific license, so the role appears under every field.</p>
   <p>Hiring or know a role we should share? <a href="https://lnkd.in/g_XSYEUY">Follow our LinkedIn page</a> and <a href="https://lnkd.in/gVCVq925">join our WhatsApp community</a>.</p>
 </div></footer>
 
 <script>
 // The community interest form's disciplines, alphabetical, with OT, PT and SLP kept together (Emma, Dec 9).
+// Physician split from NP / PA, and Mental Health renamed Counseling & Psychology next to Social Work (Emma, Dec 16).
 // A button shows only when at least one role names that discipline.
-const FIELDS = ["Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science", "Mental Health", "NP / PA", "Nursing", "OT", "PT", "SLP",
-  "Optometry", "Pharmacy", "Physician", "Radiology", "Respiratory Therapy", "Social Work"];
+const FIELDS = ["Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science", "NP / PA", "Nursing", "OT", "PT", "SLP",
+  "Optometry", "Pharmacy", "Physician", "Radiology", "Respiratory Therapy", "Social Work", "Counseling & Psychology"];
 const $ = id => document.getElementById(id);
 const state = Object.fromEntries(new URLSearchParams(location.search));
 let jobs = [];
@@ -120,15 +125,17 @@ function render() {
   for (const j of shown) {
     const li = el("li"), info = el("div", "info"), t = el("p", "title", j.title);
     if (j.featured) t.append(el("span", "badge", "This week"));
-    const tags = j.any ? j.cred + " · Open to other backgrounds" : j.cred;
-    info.append(t, el("p", "meta", [j.company, j.where, j.pay || "Pay not listed"].join(" · ")), el("p", "cred", tags));
+    if (j.any) t.append(el("span", "badge any", "Any background"));
+    info.append(t, el("p", "meta", [j.company, j.where, j.pay || "Pay not listed"].join(" · ")), el("p", "cred", j.cred));
     const a = el("a", "apply", "Apply");
     a.href = j.url; a.target = "_blank"; a.rel = "noopener";
     a.setAttribute("aria-label", `Apply: ${j.title} at ${j.company} (opens the posting)`);
     li.append(info, a); list.append(li);
   }
   const filtered = Object.values(state).some(Boolean);
-  $("count").textContent = filtered ? `${shown.length} of ${jobs.length} roles match` : `${jobs.length} roles`;
+  const anyN = shown.filter(j => j.any && !(state.field && j.fields.includes(state.field))).length;
+  $("count").textContent = (filtered ? `${shown.length} of ${jobs.length} roles match` : `${jobs.length} roles`)
+    + (state.field && anyN ? ` (${anyN} open to any background)` : "");
   $("clear").hidden = !filtered;
   $("empty").hidden = shown.length > 0;
 }
