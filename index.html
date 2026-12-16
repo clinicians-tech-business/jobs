@@ -77,8 +77,8 @@ footer p{margin:0}
 <script>
 // The community interest form's disciplines, alphabetical, with OT, PT and SLP kept together (Emma, Dec 9).
 // A button shows only when at least one role names that discipline.
-const FIELDS = ["Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science", "Mental Health", "Nursing", "OT", "PT", "SLP",
-  "Optometry", "Pharmacy", "Physician / NP / PA", "Radiology", "Respiratory Therapy", "Social Work"];
+const FIELDS = ["Audiology", "Dentistry", "Dietetics", "EMS", "Lab Science", "Mental Health", "NP / PA", "Nursing", "OT", "PT", "SLP",
+  "Optometry", "Pharmacy", "Physician", "Radiology", "Respiratory Therapy", "Social Work"];
 const $ = id => document.getElementById(id);
 const state = Object.fromEntries(new URLSearchParams(location.search));
 let jobs = [];

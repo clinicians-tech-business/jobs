@@ -180,7 +180,7 @@
    "cred": "RN, NP or PA licensed in the state; 4 years managed care",
    "fields": [
     "Nursing",
-    "Physician / NP / PA"
+    "NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -268,7 +268,7 @@
    "cred": "RN, NP, PA or PharmD; 8+ years clinical or patient services, 4+ leading people",
    "fields": [
     "Nursing",
-    "Physician / NP / PA",
+    "NP / PA",
     "Pharmacy"
    ],
    "any": false,
@@ -482,7 +482,7 @@
    "pay": "$106.4K-$210K",
    "cred": "PA-C or NP, 3+ years GI clinical experience",
    "fields": [
-    "Physician / NP / PA"
+    "NP / PA"
    ],
    "any": false,
    "family": "Sales & Clinical Specialists",
@@ -663,9 +663,11 @@
    "company": "Clover Health",
    "where": "Remote",
    "pay": "$242K-$305K",
-   "cred": "Physician, 5+ years clinical",
-   "fields": [],
-   "any": true,
+   "cred": "MD or DO, 5+ years clinical",
+   "fields": [
+    "Physician"
+   ],
+   "any": false,
    "family": "Utilization Review",
    "level": "Leadership",
    "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469843",
@@ -680,7 +682,8 @@
    "pay": "$157K-$213K",
    "cred": "MD or DO (NP, PA, PharmD considered)",
    "fields": [
-    "Physician / NP / PA",
+    "Physician",
+    "NP / PA",
     "Pharmacy"
    ],
    "any": false,
@@ -748,7 +751,8 @@
    "pay": "$125K-$145K",
    "cred": "Clinical or device background; RT, NP, PA preferred",
    "fields": [
-    "Physician / NP / PA"
+    "Respiratory Therapy",
+    "NP / PA"
    ],
    "any": false,
    "family": "Other",
@@ -817,7 +821,7 @@
    "pay": "",
    "cred": "MD or DO with an unrestricted license, board certified, 3+ years clinical",
    "fields": [
-    "Physician / NP / PA"
+    "Physician"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -834,7 +838,7 @@
    "pay": "",
    "cred": "MD or DO with an unrestricted license, board certified, 5+ years clinical",
    "fields": [
-    "Physician / NP / PA"
+    "Physician"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -886,7 +890,8 @@
    "cred": "Clinical licensure (RN, NP, PA, MD or DO) and/or an MHA or health plan operations background",
    "fields": [
     "Nursing",
-    "Physician / NP / PA"
+    "Physician",
+    "NP / PA"
    ],
    "any": false,
    "family": "Care Management",
@@ -935,7 +940,7 @@
    "pay": "$233,720-$306,758",
    "cred": "Board certified MD or DO with an unrestricted license, 6+ years clinical, 1+ year utilization review",
    "fields": [
-    "Physician / NP / PA"
+    "Physician"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -1024,7 +1029,8 @@
    "pay": "$144K-$217K",
    "cred": "MD, DO, PA or NP with Epic experience",
    "fields": [
-    "Physician / NP / PA"
+    "Physician",
+    "NP / PA"
    ],
    "any": false,
    "family": "Implementation & Customer Success",
@@ -1154,7 +1160,7 @@
    "pay": "",
    "cred": "MD or DO, 6-8 years experience",
    "fields": [
-    "Physician / NP / PA"
+    "Physician"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -1377,7 +1383,7 @@
    "pay": "",
    "cred": "MD or DO, board certified",
    "fields": [
-    "Physician / NP / PA"
+    "Physician"
    ],
    "any": false,
    "family": "Care Management",
@@ -1412,7 +1418,8 @@
    "cred": "RN, PA or MD, 2+ years CDI",
    "fields": [
     "Nursing",
-    "Physician / NP / PA"
+    "Physician",
+    "NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -1430,7 +1437,7 @@
    "cred": "RN or MD, 4+ years",
    "fields": [
     "Nursing",
-    "Physician / NP / PA"
+    "Physician"
    ],
    "any": false,
    "family": "Documentation & Quality",
