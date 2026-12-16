@@ -37,6 +37,7 @@ li{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-co
 .cred{margin:0;font-size:13px;font-weight:600;color:var(--brand)}
 .note{margin:12px 20px 0;padding:10px 14px;border-radius:8px;background:#EDE7FB;color:var(--deep);font-size:14px}
 .note p{margin:0}
+.note p+p{margin-top:6px}
 .badge.any{background:#E0F2F1;color:#0F5132}
 .badge{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:10px;background:#EDE7FB;color:var(--deep);font-size:12px;font-weight:600;vertical-align:2px}
 .apply{min-height:44px;flex-shrink:0;display:inline-flex;align-items:center;padding:0 16px;border-radius:8px;background:var(--brand);color:#fff;font-size:15px;font-weight:600;text-decoration:none}
@@ -66,7 +67,8 @@ footer p{margin:0}
 </div></section>
 
 <main class="wrap">
-  <div class="note" id="any-note"><p><strong>Any background</strong> roles don't require one specific license, so they show up under every field. If you see that tag, your clinical experience counts and you can apply.</p></div>
+  <div class="note" id="any-note"><p><strong>Any background</strong> roles don't require one specific license, so they show up under every field. If you see that tag, your clinical experience counts and you can apply.</p>
+  <p>⭐ <strong>Wednesday picks</strong> are the roles featured in this week's What's Next Wednesday post.</p></div>
   <div class="count"><span id="count" aria-live="polite"></span><button id="clear" hidden>Clear filters</button></div>
   <ul id="list"></ul>
   <div class="empty" id="empty" hidden>No roles match these filters. Try a different location or job family.</div>
@@ -74,7 +76,7 @@ footer p{margin:0}
 
 <footer><div class="wrap">
   <p>Roles stay on this page for 30 days. Pay and requirements come from each posting; check the posting before you apply.</p>
-  <p>Roles marked <span class="badge" style="margin:0">This week</span> are in this Wednesday's post. "Any background" means the posting doesn't require one specific license, so the role appears under every field.</p>
+  <p>Roles marked <span class="badge" style="margin:0">⭐ Wednesday pick</span> are featured in this week's What's Next Wednesday post. "Any background" means the posting doesn't require one specific license, so the role appears under every field.</p>
   <p>Hiring or know a role we should share? <a href="https://lnkd.in/g_XSYEUY">Follow our LinkedIn page</a> and <a href="https://lnkd.in/gVCVq925">join our WhatsApp community</a>.</p>
 </div></footer>
 
@@ -124,7 +126,7 @@ function render() {
   const list = $("list"); list.textContent = "";
   for (const j of shown) {
     const li = el("li"), info = el("div", "info"), t = el("p", "title", j.title);
-    if (j.featured) t.append(el("span", "badge", "This week"));
+    if (j.featured) { const w = el("span", "badge", "⭐ Wednesday pick"); w.title = "Featured in this week's What's Next Wednesday post"; t.append(w); }
     if (j.any) t.append(el("span", "badge any", "Any background"));
     info.append(t, el("p", "meta", [j.company, j.where, j.pay || "Pay not listed"].join(" · ")), el("p", "cred", j.cred));
     const a = el("a", "apply", "Apply");
