@@ -76,7 +76,8 @@
    "pay": "$231.2K-$280.5K + equity",
    "cred": "MD or DO, board certified, 3+ years in practice",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Product",
@@ -110,7 +111,8 @@
    "pay": "$206K-$336K + bonus + equity",
    "cred": "MD with oncology/hematology training; Associate level 1-3 years post-fellowship",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Clinical Research",
@@ -127,7 +129,8 @@
    "pay": "$221.6K-$330K",
    "cred": "MD or DO; oncology board certification preferred; 3-5 years",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Other",
@@ -144,7 +147,8 @@
    "pay": "$250K-$290K + 15% bonus",
    "cred": "Board certified FM, IM or EM; multi-state license; telehealth leadership",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Leadership",
@@ -161,7 +165,8 @@
    "pay": "$240K-$280K + equity",
    "cred": "MD or DO, 3+ years practice; pharma, medical affairs or real-world data background",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Product",
@@ -178,7 +183,8 @@
    "pay": "$300K-$400K total comp",
    "cred": "Licensed physician who completed US residency",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Product",
@@ -195,7 +201,8 @@
    "pay": "$237.7K-$312K",
    "cred": "MD or DO, 10+ years, people management; clinical policy work",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Leadership",
@@ -214,7 +221,8 @@
    "fields": [
     "Physician",
     "NP / PA",
-    "Pharmacy"
+    "Pharmacy",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Sales & Clinical Specialists",
@@ -233,7 +241,8 @@
    "fields": [
     "NP / PA",
     "Pharmacy",
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Sales & Clinical Specialists",
@@ -252,7 +261,8 @@
    "fields": [
     "NP / PA",
     "Pharmacy",
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Sales & Clinical Specialists",
@@ -444,7 +454,8 @@
    "cred": "LCSW, LPC, LMFT, LMHC or psychologist; CA license strongly preferred; 5+ years post-license",
    "fields": [
     "Social Work",
-    "Counseling & Psychology"
+    "Counseling & Psychology",
+    "Mental Health"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -509,7 +520,8 @@
    "cred": "RN, NP or PA licensed in the state; 4 years managed care",
    "fields": [
     "Nursing",
-    "NP / PA"
+    "NP / PA",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -561,7 +573,8 @@
    "cred": "LCSW, LMSW, LPC, LMFT or equivalent; 2+ years in healthcare",
    "fields": [
     "Social Work",
-    "Counseling & Psychology"
+    "Counseling & Psychology",
+    "Mental Health"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -598,7 +611,8 @@
    "fields": [
     "Nursing",
     "NP / PA",
-    "Pharmacy"
+    "Pharmacy",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Leadership",
@@ -811,7 +825,8 @@
    "pay": "$106.4K-$210K",
    "cred": "PA-C or NP, 3+ years GI clinical experience",
    "fields": [
-    "NP / PA"
+    "NP / PA",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Sales & Clinical Specialists",
@@ -943,7 +958,8 @@
    "cred": "LCSW or LMFT, California license",
    "fields": [
     "Social Work",
-    "Counseling & Psychology"
+    "Counseling & Psychology",
+    "Mental Health"
    ],
    "any": false,
    "family": "Leadership",
@@ -994,7 +1010,8 @@
    "pay": "$242K-$305K",
    "cred": "MD or DO, 5+ years clinical",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -1013,7 +1030,8 @@
    "fields": [
     "Physician",
     "NP / PA",
-    "Pharmacy"
+    "Pharmacy",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Leadership",
@@ -1081,7 +1099,8 @@
    "cred": "Clinical or device background; RT, NP, PA preferred",
    "fields": [
     "Respiratory Therapy",
-    "NP / PA"
+    "NP / PA",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Other",
@@ -1150,7 +1169,8 @@
    "pay": "",
    "cred": "MD or DO with an unrestricted license, board certified, 3+ years clinical",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -1167,7 +1187,8 @@
    "pay": "",
    "cred": "MD or DO with an unrestricted license, board certified, 5+ years clinical",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -1220,7 +1241,8 @@
    "fields": [
     "Nursing",
     "Physician",
-    "NP / PA"
+    "NP / PA",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Care Management",
@@ -1269,7 +1291,8 @@
    "pay": "$233,720-$306,758",
    "cred": "Board certified MD or DO with an unrestricted license, 6+ years clinical, 1+ year utilization review",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -1359,7 +1382,8 @@
    "cred": "MD, DO, PA or NP with Epic experience",
    "fields": [
     "Physician",
-    "NP / PA"
+    "NP / PA",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Implementation & Customer Success",
@@ -1489,7 +1513,8 @@
    "pay": "",
    "cred": "MD or DO, 6-8 years experience",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Utilization Review",
@@ -1712,7 +1737,8 @@
    "pay": "",
    "cred": "MD or DO, board certified",
    "fields": [
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Care Management",
@@ -1748,7 +1774,8 @@
    "fields": [
     "Nursing",
     "Physician",
-    "NP / PA"
+    "NP / PA",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -1766,7 +1793,8 @@
    "cred": "RN or MD, 4+ years",
    "fields": [
     "Nursing",
-    "Physician"
+    "Physician",
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
