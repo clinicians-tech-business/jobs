@@ -1,6 +1,226 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-23",
  "jobs": [
+  {
+   "title": "CDI Specialist",
+   "company": "Impact Advisors",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Nursing degree, 3+ years CDI",
+   "fields": [],
+   "any": true,
+   "family": "Documentation & Quality",
+   "level": "Experienced",
+   "url": "https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/US-Remote/Clinical-Documentation-Integrity-Specialist_R102489",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "CDI Specialist",
+   "company": "Memorial Sloan Kettering",
+   "where": "New York",
+   "pay": "",
+   "cred": "RN, 2+ years acute care",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Documentation & Quality",
+   "level": "Experienced",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Clinical-Documentation-Integrity-Specialist_105240",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Associate Principal, Safety and Risk Management",
+   "company": "Headway",
+   "where": "Remote",
+   "pay": "",
+   "cred": "LCSW, PsyD, MD/DO or RN, 4+ years",
+   "fields": [
+    "Nursing",
+    "Social Work",
+    "Physician / NP / PA",
+    "Mental Health"
+   ],
+   "any": false,
+   "family": "Documentation & Quality",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/headway/aeedf23c-1524-42c0-8ccd-874b22e661e9",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Manager, Practice Health",
+   "company": "Aledade",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Nursing or SW degree, 8+ years",
+   "fields": [],
+   "any": true,
+   "family": "Leadership",
+   "level": "Experienced",
+   "url": "https://jobs.lever.co/aledade/f3aa4e62-b4bf-45bd-afde-ae379534eed9",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Senior Manager, Clinical Pharmacy",
+   "company": "Gravie",
+   "where": "Remote",
+   "pay": "",
+   "cred": "PharmD, 5+ years",
+   "fields": [
+    "Pharmacy"
+   ],
+   "any": false,
+   "family": "Leadership",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/gravie/69d11679-210a-4b28-9b58-f379e4725ffe",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Utilization Review Clinician, Behavioral Health",
+   "company": "Centene",
+   "where": "Remote, MO",
+   "pay": "",
+   "cred": "LCSW, LPC, LMFT or RN",
+   "fields": [
+    "Nursing",
+    "Social Work",
+    "Mental Health"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "level": "Experienced",
+   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Utilization-Review-Clinician---Behavioral-Health_1668092",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Principal, Clinical Sales",
+   "company": "Spring Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Licensed clinician, master's, 5+ years",
+   "fields": [],
+   "any": true,
+   "family": "Sales & Clinical Specialists",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/2760111d-65c4-4e48-894e-e5271f8bf919",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Medical Science Liaison, Type 2 Diabetes",
+   "company": "Tandem Diabetes Care",
+   "where": "Remote",
+   "pay": "",
+   "cred": "MS, PhD, DNP, MD/DO or PharmD",
+   "fields": [
+    "Physician / NP / PA",
+    "Pharmacy"
+   ],
+   "any": false,
+   "family": "Other",
+   "level": "Experienced",
+   "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Medical-Science-Liaison---Type-2-Diabetes_JR101837",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Clinical Research Systems Specialist (eSource)",
+   "company": "Iterative Health",
+   "where": "Remote or NYC",
+   "pay": "",
+   "cred": "Research coordinator experience",
+   "fields": [],
+   "any": true,
+   "family": "Clinical Research",
+   "level": "Experienced",
+   "url": "https://job-boards.greenhouse.io/iterativehealth/jobs/4735965006",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Clinical Quality and Informatics RN",
+   "company": "Erickson Senior Living",
+   "where": "Baltimore",
+   "pay": "",
+   "cred": "RN",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Documentation & Quality",
+   "level": "Experienced",
+   "url": "https://erickson.wd108.myworkdayjobs.com/External/job/Baltimore-MD/Clinical-Quality-and-Informatics-RN_R0108057-1",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Medical Director, Appeals",
+   "company": "Clover Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "MD or DO with unrestricted US license, board certified in internal, family or emergency medicine or related, 3+ years clinical",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "level": "Leadership",
+   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8470440",
+   "posted": "2026-12-10",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Medical Director, Utilization Management (Inpatient)",
+   "company": "Clover Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "MD or DO with unrestricted US license, board certified, 5+ years clinical, 1+ year utilization management",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "level": "Leadership",
+   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469696",
+   "posted": "2026-12-10",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Clinical Liaison",
+   "company": "Recora (Aviary Health)",
+   "where": "Remote, East Coast",
+   "pay": "$150K-$200K",
+   "cred": "Cardiac or pulmonary rehab clinician or program leader: clinical exercise physiologist, RN or RRT",
+   "fields": [
+    "Nursing",
+    "Respiratory Therapy"
+   ],
+   "any": false,
+   "family": "Sales & Clinical Specialists",
+   "level": "Experienced",
+   "url": "https://job-boards.greenhouse.io/aviary/jobs/6295905004",
+   "posted": "2026-12-16",
+   "added": "2026-12-23",
+   "featured": false
+  },
   {
    "title": "Registered Dietitian, Eating Disorders (Eastern time)",
    "company": "Equip",
@@ -16,7 +236,7 @@
    "url": "https://jobs.ashbyhq.com/equip/064375d6-ddd5-435b-b972-9a6a792c0c97",
    "posted": "2026-11-11",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Registered Dietitian, Eating Disorders (Pacific time)",
@@ -101,7 +321,7 @@
    "url": "https://jobs.ashbyhq.com/radai/af3021c1-2bb9-4259-be66-7ba3153af623",
    "posted": "2026-10-30",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Medical Director / Associate Medical Director, Oncology RWE",
@@ -213,7 +433,7 @@
    "cred": "Advanced degree (MD, DO, PharmD, PhD, DNP or MS); 5+ years incl. field MSL/CSL",
    "fields": [
     "Physician",
-    "NP / PA",
+    "Physician / NP / PA",
     "Pharmacy"
    ],
    "any": false,
@@ -231,7 +451,7 @@
    "pay": "$155K-$175K",
    "cred": "Master's minimum (DNP preferred); NPs and PAs qualify",
    "fields": [
-    "NP / PA",
+    "Physician / NP / PA",
     "Pharmacy",
     "Physician"
    ],
@@ -250,7 +470,7 @@
    "pay": "$140K-$170K",
    "cred": "Master's minimum; NPs and PAs qualify",
    "fields": [
-    "NP / PA",
+    "Physician / NP / PA",
     "Pharmacy",
     "Physician"
    ],
@@ -345,7 +565,7 @@
    "url": "https://careers.unitedhealthgroup.com/job/plymouth/ssbv-clinical-claim-review-nurse-manager-remote/34088/100461515088",
    "posted": "2026-12-14",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Senior Associate, Nurse Case Manager",
@@ -362,7 +582,7 @@
    "url": "https://jobs.newyorklife.com/job/Remote-Senior-Associate%2C-Nurse-Case-Manager-PA-18834/1454511900/",
    "posted": "2026-11-30",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Consultant",
@@ -400,7 +620,7 @@
    "url": "https://careers.molinahealthcare.com/job/doral/care-review-clinician-specialty-therapist/21726/103704585824",
    "posted": "2026-11-23",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Associate Director, Speech-Language Pathology",
@@ -417,7 +637,7 @@
    "url": "https://jobs.jobvite.com/ashcompanies/job/onDaBfwv",
    "posted": "2026-12-02",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Pharmacist, Clinical Grievance and Appeals",
@@ -434,7 +654,7 @@
    "url": "https://careers-navitus.icims.com/jobs/7589/pharmacist%2c-clinical-grievance-and-appeals/job",
    "posted": "2026-12-10",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Pediatric Clinical Quality Consultant",
@@ -452,7 +672,7 @@
    "url": "https://jobs.lever.co/lyrahealth/c1f9e18d-82cb-49ec-867d-70d2c35a9adb",
    "posted": "",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Case Manager, HUB Patient Access",
@@ -467,7 +687,7 @@
    "url": "https://job-boards.greenhouse.io/prospectus/jobs/4541403009",
    "posted": "2026-12-15",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Senior Clinical Customer Success Manager, Inpatient Flow",
@@ -509,7 +729,7 @@
    "cred": "RN, NP or PA licensed in the state; 4 years managed care",
    "fields": [
     "Nursing",
-    "NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
@@ -597,7 +817,7 @@
    "cred": "RN, NP, PA or PharmD; 8+ years clinical or patient services, 4+ leading people",
    "fields": [
     "Nursing",
-    "NP / PA",
+    "Physician / NP / PA",
     "Pharmacy"
    ],
    "any": false,
@@ -811,7 +1031,7 @@
    "pay": "$106.4K-$210K",
    "cred": "PA-C or NP, 3+ years GI clinical experience",
    "fields": [
-    "NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Sales & Clinical Specialists",
@@ -819,7 +1039,7 @@
    "url": "https://jobs.ashbyhq.com/hinge-health/9fbbc3fb-c467-4af6-92be-326cd61c6ef0",
    "posted": "2026-11-17",
    "added": "2026-12-16",
-   "featured": true
+   "featured": false
   },
   {
    "title": "AAC Consultant",
@@ -1012,7 +1232,7 @@
    "cred": "MD or DO (NP, PA, PharmD considered)",
    "fields": [
     "Physician",
-    "NP / PA",
+    "Physician / NP / PA",
     "Pharmacy"
    ],
    "any": false,
@@ -1081,7 +1301,7 @@
    "cred": "Clinical or device background; RT, NP, PA preferred",
    "fields": [
     "Respiratory Therapy",
-    "NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Other",
@@ -1144,40 +1364,6 @@
    "featured": false
   },
   {
-   "title": "Medical Director, Appeals",
-   "company": "Clover Health",
-   "where": "Remote",
-   "pay": "",
-   "cred": "MD or DO with an unrestricted license, board certified, 3+ years clinical",
-   "fields": [
-    "Physician"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8470440",
-   "posted": "2026-12-10",
-   "level": "Leadership",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
-   "title": "Medical Director, Utilization Management (Inpatient)",
-   "company": "Clover Health",
-   "where": "Remote",
-   "pay": "",
-   "cred": "MD or DO with an unrestricted license, board certified, 5+ years clinical",
-   "fields": [
-    "Physician"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469696",
-   "posted": "2026-12-10",
-   "level": "Leadership",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
    "title": "Clinical Manager (RN)",
    "company": "Vynca",
    "where": "Remote, CA license",
@@ -1220,7 +1406,7 @@
    "fields": [
     "Nursing",
     "Physician",
-    "NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Care Management",
@@ -1359,7 +1545,7 @@
    "cred": "MD, DO, PA or NP with Epic experience",
    "fields": [
     "Physician",
-    "NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Implementation & Customer Success",
@@ -1748,7 +1934,7 @@
    "fields": [
     "Nursing",
     "Physician",
-    "NP / PA"
+    "Physician / NP / PA"
    ],
    "any": false,
    "family": "Documentation & Quality",
