@@ -27,6 +27,14 @@ h1{margin:0;font-size:28px;line-height:1.2}
 .selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .selects label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--sub)}
 select{min-height:40px;border:1px solid #D1D5DB;border-radius:8px;background:#fff;font:inherit;font-size:14px;color:var(--ink);padding:0 8px;width:100%}
+.multi{position:relative;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--sub);min-width:0}
+.multi summary{min-height:40px;border:1px solid #D1D5DB;border-radius:8px;background:#fff;font-size:14px;font-weight:400;color:var(--ink);padding:0 28px 0 10px;line-height:38px;cursor:pointer;list-style:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative}
+.multi summary::-webkit-details-marker{display:none}
+.multi summary::after{content:"▾";position:absolute;right:10px;top:0;color:var(--sub)}
+.panel{position:absolute;z-index:5;top:100%;left:0;margin-top:4px;width:max(100%,280px);max-width:calc(100vw - 40px);max-height:320px;overflow:auto;background:#fff;border:1px solid #D1D5DB;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:6px}
+.panel label{display:flex;flex-direction:row;align-items:center;gap:10px;min-height:40px;padding:0 8px;border-radius:6px;font-size:14px;font-weight:400;color:var(--ink);cursor:pointer}
+.panel label:hover{background:#F3F0FB}
+.panel input{width:18px;height:18px;flex-shrink:0;accent-color:var(--brand)}
 .count{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px 8px;font-size:14px;color:var(--sub)}
 .count button{background:none;border:0;color:var(--brand);font:inherit;font-size:14px;cursor:pointer;padding:8px 0}
 ul{list-style:none;margin:0;padding:0;background:#fff;border-top:1px solid var(--line)}
@@ -46,7 +54,7 @@ li{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-co
 footer .wrap{padding:24px 20px 40px;font-size:14px;color:var(--sub);display:flex;flex-direction:column;gap:8px}
 footer p{margin:0}
 :focus-visible{outline:3px solid var(--lav);outline-offset:2px}
-@media (max-width:520px){.selects{grid-template-columns:1fr 1fr}.selects label:last-child{grid-column:span 2}h1{font-size:24px}}
+@media (max-width:520px){.selects{grid-template-columns:1fr 1fr}.selects label:last-child{grid-column:span 2}h1{font-size:24px}.panel{left:auto;right:0}}
 </style>
 </head>
 <body>
@@ -61,7 +69,9 @@ footer p{margin:0}
   <div class="chips" id="fields" role="group" aria-labelledby="field-label"></div>
   <div class="selects">
     <label>Location<select id="loc"><option value="">Any</option><option>Remote</option><option>New York</option><option>DC-Baltimore</option><option>San Francisco</option><option>Philadelphia</option><option>Other US cities</option></select></label>
-    <label>Job Family<select id="family"><option value="">Any</option></select></label>
+    <div class="multi"><span id="family-label">Job Family</span>
+      <details id="family-box"><summary id="family-sum" aria-labelledby="family-label family-sum">Any</summary>
+        <div class="panel" id="family" role="group" aria-labelledby="family-label"></div></details></div>
     <label>Experience<select id="level"><option value="">Any</option><option value="Entry">Entry Level</option><option value="Experienced">Experienced</option><option value="Leadership">Leadership</option></select></label>
   </div>
 </div></section>
@@ -104,9 +114,10 @@ function inLoc(j, loc) { return place(j) === loc; }
 function matches(j) {
   return (!state.field || j.fields.includes(state.field) || j.any)
     && (!state.loc || inLoc(j, state.loc))
-    && (!state.family || j.family === state.family)
+    && (!state.family || fams().includes(j.family))
     && (!state.level || j.level === state.level);
 }
+function fams() { return state.family ? state.family.split("|") : []; }  // several job families can be picked at once
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
 function renderChips() {
@@ -121,7 +132,10 @@ function renderChips() {
 }
 function render() {
   renderChips();
-  ["loc", "family", "level"].forEach(k => $(k).value = state[k] || "");
+  ["loc", "level"].forEach(k => $(k).value = state[k] || "");
+  const picked = fams();
+  $("family").querySelectorAll("input").forEach(i => i.checked = picked.includes(i.value));
+  $("family-sum").textContent = !picked.length ? "Any" : picked.length === 1 ? picked[0] : `${picked.length} selected`;
   const shown = jobs.filter(matches);
   const list = $("list"); list.textContent = "";
   for (const j of shown) {
@@ -147,7 +161,10 @@ function set(k, v) {
   history.replaceState(null, "", q ? "?" + q : location.pathname);
   render();
 }
-["loc", "family", "level"].forEach(k => $(k).onchange = e => set(k, e.target.value));
+["loc", "level"].forEach(k => $(k).onchange = e => set(k, e.target.value));
+$("family").onchange = () => set("family", [...$("family").querySelectorAll("input:checked")].map(i => i.value).join("|"));
+document.addEventListener("click", e => { if (!$("family-box").contains(e.target)) $("family-box").open = false; });
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("family-box").open = false; });
 $("clear").onclick = () => { for (const k of Object.keys(state)) delete state[k]; set("x", ""); };
 
 fetch("jobs.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
@@ -155,8 +172,10 @@ fetch("jobs.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   jobs = d.jobs.sort((a, b) => order[a.featured] - order[b.featured] || b.added.localeCompare(a.added) || (b.posted || "").localeCompare(a.posted || ""));
   const places = new Set(jobs.map(place));
   [...$("loc").options].forEach(o => { if (o.value && !places.has(o.value)) o.remove(); });  // hide cities with no roles this month
-  const fams = [...new Set(jobs.map(j => j.family))].sort();
-  for (const f of fams) $("family").append(new Option(f, f));
+  for (const f of [...new Set(jobs.map(j => j.family))].sort()) {
+    const l = el("label"), i = el("input"); i.type = "checkbox"; i.value = f;
+    l.append(i, `${f} (${jobs.filter(j => j.family === f).length})`); $("family").append(l);
+  }
   const up = new Date(d.updated + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
   $("summary").textContent = `${jobs.length} roles beyond the bedside · Updated ${up}`;
   render();
