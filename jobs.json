@@ -170,6 +170,251 @@
    "featured": true
   },
   {
+   "title": "RCM Client Success Manager",
+   "company": "Prompt Health",
+   "where": "Remote",
+   "pay": "$80K-$95K",
+   "cred": "Licensed rehab therapist (PT, OT or SLP)",
+   "fields": [
+    "PT",
+    "OT",
+    "SLP"
+   ],
+   "any": false,
+   "family": "Implementation & Customer Success",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/Prompt/cc81ddb2-5080-4f63-a4aa-3d43befc0fc6",
+   "posted": "2026-12-17",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "EDI Success Manager",
+   "company": "Prompt Health",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Rehab clinician background (PT, OT, SLP, PTA, COTA) or rehab billing preferred",
+   "fields": [
+    "PT",
+    "OT",
+    "SLP"
+   ],
+   "any": false,
+   "family": "Implementation & Customer Success",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/Prompt/16b6d920-0d04-4bf0-981c-8d5959409f53",
+   "posted": "2026-12-17",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Clinical Intelligence Quality Specialist",
+   "company": "Post Acute Analytics",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Active clinical license in nursing, occupational therapy, physical therapy or a related discipline",
+   "fields": [
+    "Nursing",
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Documentation & Quality",
+   "level": "Experienced",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751622",
+   "posted": "2026-12-22",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Clinical Territory Manager",
+   "company": "MedRhythms",
+   "where": "Remote, travel",
+   "pay": "$80K-$100K",
+   "cred": "Healthcare degree required, PT or OT strongly preferred, 3+ years medical device or healthcare sales",
+   "fields": [
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Sales & Clinical Specialists",
+   "level": "Experienced",
+   "url": "https://jobs.lever.co/medrhythms/b475de21-6df8-4bec-8f82-7a92dfcf25e9",
+   "posted": "2026-12-22",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Associate Clinical Territory Manager",
+   "company": "MedRhythms",
+   "where": "Remote, travel",
+   "pay": "$65K-$80K",
+   "cred": "Healthcare degree preferred, PT or OT strongly preferred",
+   "fields": [
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Sales & Clinical Specialists",
+   "level": "Entry",
+   "url": "https://jobs.lever.co/medrhythms/cba2bd76-fc46-4f93-bdbf-5c461c53fec8",
+   "posted": "2026-12-22",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Territory Manager, Clinical Sales (Atlanta)",
+   "company": "Myomo",
+   "where": "Remote, live in territory",
+   "pay": "$90K-$100K",
+   "cred": "OT, PT, neuro rehab or O&P background preferred (OTR/L, PT, PTA, CPO)",
+   "fields": [
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Sales & Clinical Specialists",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/myomo-inc/jobs/territory-manager-clinical-sales-atlanta?utm_source=api",
+   "posted": "2026-12-13",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Territory Manager (San Francisco Region)",
+   "company": "Kandu Health",
+   "where": "Remote, live in territory",
+   "pay": "$100K-$130K",
+   "cred": "PT, OT, RN or other clinical background a plus",
+   "fields": [
+    "PT",
+    "OT",
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Sales & Clinical Specialists",
+   "level": "Experienced",
+   "url": "https://kandu.com/listing/?gh_jid=4548449009",
+   "posted": "2026-12-11",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Quality Manager",
+   "company": "Ascension",
+   "where": "Remote",
+   "pay": "",
+   "cred": "RN, OTR or PT preferred",
+   "fields": [
+    "Nursing",
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Documentation & Quality",
+   "level": "Experienced",
+   "url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45684",
+   "posted": "2026-12-22",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Corporate Nutrition Services Operations Manager",
+   "company": "Encompass Health",
+   "where": "Remote, site visits",
+   "pay": "",
+   "cred": "Registered Dietitian or Certified Dietary Manager required",
+   "fields": [
+    "Dietetics"
+   ],
+   "any": false,
+   "family": "Clinical Operations",
+   "level": "Experienced",
+   "url": "https://ibwsjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2534831",
+   "posted": "2026-12-22",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Case Manager, Nutrition",
+   "company": "PRO-spectus",
+   "where": "Remote",
+   "pay": "$40-$54 an hour",
+   "cred": "Registered Dietitian, case management experience preferred",
+   "fields": [
+    "Dietetics"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/pro-spectus/jobs/case-manager-nutrition-registered-dietitian-enteral-w-pediatrics-a-plus?utm_source=api",
+   "posted": "2026-12-11",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Physical Therapist, Clinical AI Evaluation (contract)",
+   "company": "Volga Partners",
+   "where": "Remote",
+   "pay": "$40-$60 an hour",
+   "cred": "Active US physical therapist license",
+   "fields": [
+    "PT"
+   ],
+   "any": false,
+   "family": "Clinical AI",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/physical-therapist-clinical-ai-evaluation-u-s-remote?utm_source=api",
+   "posted": "2026-12-19",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Perioperative and Procedural Services Program Manager",
+   "company": "Ascension",
+   "where": "Remote, 25% travel",
+   "pay": "",
+   "cred": "No license required, 2+ years experience with a degree",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44578",
+   "posted": "2026-12-18",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Project Manager",
+   "company": "Northwell Health",
+   "where": "New York, hybrid (Brooklyn)",
+   "pay": "",
+   "cred": "No license required, bachelor's and 1 to 3 years experience",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Entry",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201249",
+   "posted": "2026-12-21",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Project Manager, Commercialization",
+   "company": "Lyra Health",
+   "where": "Remote",
+   "pay": "$106K-$146K",
+   "cred": "No license required, 6+ years project management or operations in healthcare or B2B tech",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://jobs.lever.co/lyrahealth/8b34892f-d7f1-4dd0-be60-23748be07d87",
+   "posted": "2026-12-11",
+   "added": "2026-12-16",
+   "featured": false
+  },
+  {
    "title": "Medical Director, Appeals",
    "company": "Clover Health",
    "where": "Remote",
@@ -889,21 +1134,6 @@
    "level": "Experienced",
    "url": "https://jobs.lever.co/aledade/8acb776f-b21c-45ae-a21e-e9f28c4d9cb5",
    "posted": "2026-11-24",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
-   "title": "Project Manager, Commercialization",
-   "company": "Lyra Health",
-   "where": "Remote",
-   "pay": "$106K-$146K",
-   "cred": "6+ years project management or commercial operations in healthcare or B2B tech",
-   "fields": [],
-   "any": true,
-   "family": "Other",
-   "level": "Experienced",
-   "url": "https://jobs.lever.co/lyrahealth/8b34892f-d7f1-4dd0-be60-23748be07d87",
-   "posted": "2026-12-11",
    "added": "2026-12-16",
    "featured": false
   },
