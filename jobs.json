@@ -39,24 +39,6 @@
    "featured": true
   },
   {
-   "title": "Clinical Intelligence Quality Specialist",
-   "company": "Post Acute Analytics",
-   "where": "Remote",
-   "pay": "",
-   "cred": "Licensed nurse, OT or PT",
-   "fields": [
-    "PT",
-    "OT"
-   ],
-   "any": false,
-   "family": "Quality & Patient Safety",
-   "level": "Experienced",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751622",
-   "posted": "",
-   "added": "2026-12-23",
-   "featured": true
-  },
-  {
    "title": "Nutrition Services Operations Manager",
    "company": "Encompass Health",
    "where": "Remote",
@@ -127,18 +109,16 @@
    "featured": true
   },
   {
-   "title": "Reviewing Medical Director, Medicare",
-   "company": "Humana",
+   "title": "Clinical Solutions Consultant",
+   "company": "Medicom",
    "where": "Remote",
-   "pay": "$224K-$313K",
-   "cred": "MD or DO, board certified",
-   "fields": [
-    "Physician / NP / PA"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Leadership",
-   "url": "https://himalayas.app/companies/humana/jobs/reviewing-md-national-op-medicare?utm_source=api",
+   "pay": "$115K-$125K",
+   "cred": "Radiology or imaging background, 5+ years",
+   "fields": [],
+   "any": true,
+   "family": "Solutions Consulting (Pre-Sales)",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/medicom/jobs/clinical-solutions-consultant?utm_source=api",
    "posted": "",
    "added": "2026-12-23",
    "featured": true
@@ -174,6 +154,23 @@
    "family": "Project & Program Management",
    "level": "Experienced",
    "url": "https://himalayas.app/companies/the-cigna-group/jobs/clinical-program-advisor-express-scripts-remote-formulary-consulting?utm_source=api",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Reviewing Medical Director, Medicare",
+   "company": "Humana",
+   "where": "Remote",
+   "pay": "$224K-$313K",
+   "cred": "MD or DO, board certified",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "level": "Leadership",
+   "url": "https://himalayas.app/companies/humana/jobs/reviewing-md-national-op-medicare?utm_source=api",
    "posted": "",
    "added": "2026-12-23",
    "featured": true
@@ -1004,23 +1001,6 @@
    "featured": false
   },
   {
-   "title": "Clinical Solutions Consultant",
-   "company": "Medicom",
-   "where": "Remote",
-   "pay": "$115K-$125K",
-   "cred": "5+ years clinical or healthcare IT role, radiology or imaging workflow experience, ARRT a plus",
-   "fields": [
-    "Radiology"
-   ],
-   "any": true,
-   "family": "Solutions Consulting (pre-sales)",
-   "level": "Experienced",
-   "url": "https://himalayas.app/companies/medicom/jobs/clinical-solutions-consultant?utm_source=api",
-   "posted": "2026-12-23",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Customer Enablement Trainer",
    "company": "Latent Health",
    "where": "Remote",
@@ -1256,6 +1236,265 @@
    "level": "Experienced",
    "url": "https://himalayas.app/companies/managed-medical-review-organization/jobs/physician-independent-medical-reviewer?utm_source=api",
    "posted": "2026-12-18",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Director of Clinical Programs",
+   "company": "Hopscotch Primary Care",
+   "where": "Remote",
+   "pay": "$150K-$180K",
+   "cred": "MD/DO, NP or PA required, 5+ years clinical experience developing or leading clinical programs",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Clinical Operations",
+   "level": "Leadership",
+   "url": "https://job-boards.greenhouse.io/hopscotchprimarycare/jobs/6281588004",
+   "posted": "2026-12-08",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Digital Program Manager",
+   "company": "Datavant",
+   "where": "Remote",
+   "pay": "$100K-$125K",
+   "cred": "No license required, 3-6 years in operations, project management, healthcare or customer-facing roles",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/datavant/jobs/digital-program-manager?utm_source=api",
+   "posted": "2026-12-22",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Manager, Clinical Programs",
+   "company": "Navitus Health Solutions",
+   "where": "Remote",
+   "pay": "$124K-$155K",
+   "cred": "PharmD or pharmacy degree required, RPh license may be required, 3+ years clinical incl. managed care",
+   "fields": [
+    "Pharmacy"
+   ],
+   "any": false,
+   "family": "Project & Program Management",
+   "level": "Leadership",
+   "url": "https://himalayas.app/companies/navitus-health-solutions/jobs/manager-clinical-programs?utm_source=api",
+   "posted": "2026-12-12",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Implementation Manager",
+   "company": "HeartFlow",
+   "where": "Denver or Phoenix, field-based, travel",
+   "pay": "$100K-$120K",
+   "cred": "No license required, science or engineering degree, 3+ years experience, hospital operations knowledge",
+   "fields": [
+    "Radiology"
+   ],
+   "any": true,
+   "family": "Implementation",
+   "level": "Experienced",
+   "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6275475004",
+   "posted": "2026-12-02",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Behavioral Health Project Associate",
+   "company": "Altarum",
+   "where": "Remote",
+   "pay": "$73K-$88K",
+   "cred": "No license required, bachelor's, behavioral health knowledge, event planning and client report writing experience",
+   "fields": [
+    "Mental Health"
+   ],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Entry",
+   "url": "https://jobs.lever.co/altarum/2eb37623-9eac-41f6-9064-75bc25f5dec7",
+   "posted": "2026-12-07",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Junior Project Manager (VHA client)",
+   "company": "Aptive",
+   "where": "Remote",
+   "pay": "",
+   "cred": "4 years project management, or 2 if licensed (LPN, RN, MD, DO, DDS); federal agency and EHR project experience",
+   "fields": [
+    "Nursing",
+    "Physician / NP / PA",
+    "Dentistry"
+   ],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Entry",
+   "url": "https://himalayas.app/companies/aptive/jobs/project-manager-junior?utm_source=api",
+   "posted": "2026-12-10",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Sr. Project Manager, Implementation (Archimedes)",
+   "company": "Navitus Health Solutions",
+   "where": "Remote",
+   "pay": "",
+   "cred": "No license required, 3+ years project, implementation or onboarding work; healthcare or PBM preferred",
+   "fields": [],
+   "any": true,
+   "family": "Implementation",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/navitus-health-solutions/jobs/sr-project-manager-implementation-archimedes?utm_source=api",
+   "posted": "2026-12-18",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Customer Program Manager",
+   "company": "Briya",
+   "where": "Remote",
+   "pay": "",
+   "cred": "No license required, 1+ year customer success or implementation, scientific or research foundation",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/briya/jobs/customer-program-manager?utm_source=api",
+   "posted": "2026-12-15",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Program Manager, Strategy & Operations",
+   "company": "Aledade",
+   "where": "Remote",
+   "pay": "$119K-$170K",
+   "cred": "No license required, 5+ years operations, strategy, program management or consulting, bachelor's or equivalent",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://jobs.lever.co/aledade/430e3661-5722-42dc-857a-2f5a2a48ac3a",
+   "posted": "2026-12-01",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Chief of Staff to the Chief Medical Officer",
+   "company": "Ambience Healthcare",
+   "where": "Remote, travel",
+   "pay": "$136K-$228K",
+   "cred": "No license required, 5 to 8+ years leading complex cross-functional initiatives, about 25% travel",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Leadership",
+   "url": "https://jobs.ashbyhq.com/ambiencehealthcare/0cb82896-2d53-44f5-af6f-76f6c30e90ca",
+   "posted": "2026-12-10",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Senior Implementation Manager",
+   "company": "SmithRx",
+   "where": "Remote",
+   "pay": "",
+   "cred": "No license required, 8 to 12 years professional experience, healthcare or pharmacy experience strongly preferred",
+   "fields": [
+    "Pharmacy"
+   ],
+   "any": true,
+   "family": "Implementation",
+   "level": "Experienced",
+   "url": "https://job-boards.greenhouse.io/smithrx/jobs/8959114002",
+   "posted": "2026-11-23",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Radiation Oncology SME Project Manager",
+   "company": "Prometheus Federal Services",
+   "where": "Remote",
+   "pay": "$140K-$160K",
+   "cred": "Radiation oncology operations and facility startup experience; radiation therapist (ARRT) or dosimetrist preferred",
+   "fields": [
+    "Radiology"
+   ],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/prometheus-federal-services/jobs/radiation-oncology-sme-project-manager?utm_source=api",
+   "posted": "2026-12-12",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Program Coordinator, Advance Care Planning",
+   "company": "Aledade",
+   "where": "Remote",
+   "pay": "",
+   "cred": "No license required, bachelor's, 2+ years in an administrative role, healthcare experience preferred",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Entry",
+   "url": "https://himalayas.app/companies/aledade/jobs/program-coordinator-cacp?utm_source=api",
+   "posted": "2026-11-23",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Project Manager",
+   "company": "Institute for Healthcare Improvement",
+   "where": "Remote, some travel",
+   "pay": "$64K-$103K",
+   "cred": "No license required, 3 to 5 years in a project management role, CAPM or working towards it, NetSuite experience",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/institute-for-healthcare-improvement/jobs/project-manager?utm_source=api",
+   "posted": "2026-12-01",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Implementation Project Manager",
+   "company": "Latent Health",
+   "where": "Remote",
+   "pay": "$115K-$170K",
+   "cred": "No license required, 3-7 years project management in healthcare or health IT, clinical workflow background a plus",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/latent/01879991-18a8-4278-9c26-459d1aee94f9",
+   "posted": "2026-12-02",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Clinical Intelligence Quality Specialist",
+   "company": "Post Acute Analytics",
+   "where": "Remote",
+   "pay": "",
+   "cred": "Licensed nurse, OT or PT",
+   "fields": [
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Quality & Patient Safety",
+   "level": "Experienced",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751622",
+   "posted": "",
    "added": "2026-12-23",
    "featured": false
   },
