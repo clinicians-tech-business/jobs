@@ -6,7 +6,7 @@
    "company": "Prompt Health",
    "where": "Remote",
    "pay": "$80K-$95K",
-   "cred": "Licensed PT, OT or SLP",
+   "cred": "PT, OT or SLP license",
    "fields": [
     "PT",
     "OT",
@@ -16,24 +16,6 @@
    "family": "Customer Success",
    "level": "Experienced",
    "url": "https://jobs.ashbyhq.com/Prompt/cc81ddb2-5080-4f63-a4aa-3d43befc0fc6",
-   "posted": "",
-   "added": "2026-12-23",
-   "featured": true
-  },
-  {
-   "title": "Regional Clinical Specialist",
-   "company": "Myomo",
-   "where": "Remote",
-   "pay": "$75K-$85K",
-   "cred": "Licensed OT or PT, 3+ years",
-   "fields": [
-    "PT",
-    "OT"
-   ],
-   "any": false,
-   "family": "Clinical Specialist & Device Education",
-   "level": "Experienced",
-   "url": "https://himalayas.app/companies/myomo-inc/jobs/regional-clinical-specialist-northeast?utm_source=api",
    "posted": "",
    "added": "2026-12-23",
    "featured": true
@@ -131,7 +113,7 @@
    "company": "Highmark Health",
    "where": "Remote",
    "pay": "$73K-$119K",
-   "cred": "RN, social worker or counselor, 3+ years",
+   "cred": "RN, social worker or counselor",
    "fields": [
     "Nursing",
     "Social Work"
@@ -140,6 +122,23 @@
    "family": "Care Management",
    "level": "Experienced",
    "url": "https://himalayas.app/companies/highmark-health/jobs/medical-case-manager-remote?utm_source=api",
+   "posted": "",
+   "added": "2026-12-23",
+   "featured": true
+  },
+  {
+   "title": "Reviewing Medical Director, Medicare",
+   "company": "Humana",
+   "where": "Remote",
+   "pay": "$224K-$313K",
+   "cred": "MD or DO, board certified",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Utilization Review",
+   "level": "Leadership",
+   "url": "https://himalayas.app/companies/humana/jobs/reviewing-md-national-op-medicare?utm_source=api",
    "posted": "",
    "added": "2026-12-23",
    "featured": true
@@ -1274,6 +1273,24 @@
    "level": "Experienced",
    "url": "https://himalayas.app/companies/managed-medical-review-organization/jobs/physician-independent-medical-reviewer?utm_source=api",
    "posted": "2026-12-18",
+   "added": "2026-12-23",
+   "featured": false
+  },
+  {
+   "title": "Regional Clinical Specialist",
+   "company": "Myomo",
+   "where": "Remote",
+   "pay": "$75K-$85K",
+   "cred": "Licensed OT or PT, 3+ years",
+   "fields": [
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Clinical Specialist & Device Education",
+   "level": "Experienced",
+   "url": "https://himalayas.app/companies/myomo-inc/jobs/regional-clinical-specialist-northeast?utm_source=api",
+   "posted": "",
    "added": "2026-12-23",
    "featured": false
   },
