@@ -1,12 +1,183 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
+  {
+   "title": "Clinical Liaison Resource, Inpatient Rehabilitation",
+   "company": "Lifepoint Rehabilitation",
+   "where": "Remote",
+   "pay": "$95K-$110K",
+   "cred": "RN, PT, OT or SLP license",
+   "fields": [
+    "Nursing",
+    "PT",
+    "OT",
+    "SLP"
+   ],
+   "any": false,
+   "family": "Clinical Liaison & Referral Development",
+   "level": "Experienced",
+   "url": "https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/366256",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Clinical Intelligence Quality Specialist",
+   "company": "Post Acute Analytics",
+   "where": "Remote",
+   "pay": "",
+   "cred": "RN, OT, PT or other license",
+   "fields": [
+    "Nursing",
+    "PT",
+    "OT"
+   ],
+   "any": false,
+   "family": "Quality & Patient Safety",
+   "level": "Experienced",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751622",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Clinical Onboarding & Training Lead",
+   "company": "Allara Health",
+   "where": "Remote, $82.5K",
+   "pay": "",
+   "cred": "Registered Dietitian",
+   "fields": [
+    "Dietetics"
+   ],
+   "any": false,
+   "family": "Training & Instructional Design",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/allarahealth/2d2004a6-01db-467d-b6b0-d7965a15c8d0",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Clinical Documentation Specialist, CDI",
+   "company": "Atlantic Health System",
+   "where": "Remote, NJ",
+   "pay": "",
+   "cred": "RN preferred",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Documentation & Revenue Integrity",
+   "level": "Experienced",
+   "url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35490",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "RN Case Manager",
+   "company": "Florida Blue",
+   "where": "Remote",
+   "pay": "",
+   "cred": "RN license",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42554",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Registered Nurse Research Coordinator",
+   "company": "Ascension",
+   "where": "Remote",
+   "pay": "",
+   "cred": "RN license",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Clinical Research",
+   "level": "Experienced",
+   "url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46075",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Clinical AI Lead",
+   "company": "Counsel Health",
+   "where": "Remote",
+   "pay": "$250K",
+   "cred": "MD or DO",
+   "fields": [
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Clinical Informatics & AI",
+   "level": "Experienced",
+   "url": "https://jobs.ashbyhq.com/counsel/9ed6c2a7-fbd1-40d0-acfa-59e01d6c5bb4",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Vascular Clinical Specialist (Indianapolis)",
+   "company": "Penumbra",
+   "where": "Remote",
+   "pay": "$80K-$120K",
+   "cred": "Radiology tech or interventional training",
+   "fields": [
+    "Radiology"
+   ],
+   "any": false,
+   "family": "Clinical Specialist & Device Education",
+   "level": "Experienced",
+   "url": "https://jobs.lever.co/penumbrainc/8e676c6f-b39f-4f98-8188-79b1509abd91",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Senior Director, Clinical Program Management",
+   "company": "Aledade",
+   "where": "Remote",
+   "pay": "$196K-$265K",
+   "cred": "Clinical degree welcome",
+   "fields": [],
+   "any": true,
+   "family": "Project & Program Management",
+   "level": "Leadership",
+   "url": "https://jobs.lever.co/aledade/ddd290d9-881d-4901-9db8-5742e1fcd7d1",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
+  {
+   "title": "Senior Data Analyst, Clinical Outcomes & Value",
+   "company": "Omada Health",
+   "where": "Remote, $142.6K-$178.3K",
+   "pay": "",
+   "cred": "No license required",
+   "fields": [],
+   "any": true,
+   "family": "Health Data & Analytics",
+   "level": "Experienced",
+   "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8485746",
+   "posted": "",
+   "added": "2026-12-30",
+   "featured": true
+  },
   {
    "title": "EDI Success Manager",
    "company": "Prompt Health",
    "where": "Remote",
    "pay": "$75K-$90K",
-   "cred": "PT, OT, SLP, PTA or COTA background preferred; billing training provided",
+   "cred": "Rehab clinician background (PT, OT, SLP) preferred",
    "fields": [
     "PT",
     "OT",
@@ -17,8 +188,107 @@
    "level": "Experienced",
    "url": "https://jobs.ashbyhq.com/Prompt/16b6d920-0d04-4bf0-981c-8d5959409f53",
    "posted": "2026-12-17",
-   "added": "2026-12-29",
-   "featured": true
+   "added": "2026-12-30",
+   "featured": false
+  },
+  {
+   "title": "Compliance Manager",
+   "company": "Imagine Pediatrics",
+   "where": "Remote",
+   "pay": "$100K-$130K",
+   "cred": "No license required; 5+ years healthcare compliance, telehealth preferred",
+   "fields": [],
+   "any": true,
+   "family": "Compliance & Accreditation",
+   "level": "Experienced",
+   "url": "https://job-boards.greenhouse.io/imaginepediatrics/jobs/4767443005",
+   "posted": "2026-12-29",
+   "added": "2026-12-30",
+   "featured": false
+  },
+  {
+   "title": "Senior Manager, Risk Adjustment Education",
+   "company": "Aledade",
+   "where": "Remote",
+   "pay": "$128K-$174K",
+   "cred": "No license required; 10+ years healthcare and value-based care experience",
+   "fields": [],
+   "any": true,
+   "family": "Population Health & Value-Based Care",
+   "level": "Experienced",
+   "url": "https://jobs.lever.co/aledade/29c03de1-7263-4a54-9939-13c23cb6482b",
+   "posted": "2026-12-22",
+   "added": "2026-12-30",
+   "featured": false
+  },
+  {
+   "title": "Vascular Clinical Specialist (Greenville, SC)",
+   "company": "Penumbra",
+   "where": "Remote (Greenville, SC territory)",
+   "pay": "$80K-$120K",
+   "cred": "Radiology technology or neuro-interventional training, 3+ years",
+   "fields": [
+    "Radiology"
+   ],
+   "any": false,
+   "family": "Clinical Specialist & Device Education",
+   "level": "Experienced",
+   "url": "https://jobs.lever.co/penumbrainc/7a58f3e7-d311-4670-9e02-7070729a7f38",
+   "posted": "2026-12-17",
+   "added": "2026-12-30",
+   "featured": false
+  },
+  {
+   "title": "Clinical Quality Improvement Specialist",
+   "company": "Northwell Health",
+   "where": "New York, NY",
+   "pay": "",
+   "cred": "BSN and NY RN license (NP or PA also accepted)",
+   "fields": [
+    "Nursing",
+    "Physician / NP / PA"
+   ],
+   "any": false,
+   "family": "Quality & Patient Safety",
+   "level": "Experienced",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202999",
+   "posted": "2026-12-23",
+   "added": "2026-12-30",
+   "featured": false
+  },
+  {
+   "title": "Navigator Registered Nurse Specialist, Interventional Radiology",
+   "company": "Northwell Health",
+   "where": "New York, NY",
+   "pay": "",
+   "cred": "BSN and NY RN license, 3-5 years",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Care Management",
+   "level": "Experienced",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206252",
+   "posted": "2026-12-29",
+   "added": "2026-12-30",
+   "featured": false
+  },
+  {
+   "title": "Clinical Professional Development Educator",
+   "company": "Northwell Health",
+   "where": "New York, NY",
+   "pay": "",
+   "cred": "MSN and NY or CT RN license, 4-7 years",
+   "fields": [
+    "Nursing"
+   ],
+   "any": false,
+   "family": "Training & Instructional Design",
+   "level": "Experienced",
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/197214",
+   "posted": "2026-12-23",
+   "added": "2026-12-30",
+   "featured": false
   },
   {
    "title": "AAC Consultant (Wichita, KS)",
@@ -35,7 +305,7 @@
    "url": "https://smartboxaac.com/us/aac-consultant-job-wichita-ks/",
    "posted": "2026-12-17",
    "added": "2026-12-29",
-   "featured": true
+   "featured": false
   },
   {
    "title": "AAC Consultant (Milwaukee, WI)",
@@ -52,7 +322,7 @@
    "url": "https://smartboxaac.com/us/aac-consultant-job-milwaukee-wi/",
    "posted": "2026-12-17",
    "added": "2026-12-29",
-   "featured": true
+   "featured": false
   },
   {
    "title": "AAC Consultant (Missoula, MT)",
@@ -69,7 +339,7 @@
    "url": "https://smartboxaac.com/us/aac-consultant-job-missoula-mt/",
    "posted": "2026-12-17",
    "added": "2026-12-29",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Reviewer, Respiratory Therapist",
@@ -86,24 +356,7 @@
    "url": "https://recruiting.ultipro.com/INT1078IHCS/JobBoard/0f2d0fd8-1ec0-46a7-a389-79c391c42aab/OpportunityDetail?opportunityId=6ffcc52e-e32f-477e-8ec7-67f8635657e4",
    "posted": "2026-12-23",
    "added": "2026-12-29",
-   "featured": true
-  },
-  {
-   "title": "Clinical Pharmacist",
-   "company": "MVP Health Care",
-   "where": "Remote, NY",
-   "pay": "$94K-$125K",
-   "cred": "New York pharmacist license (or able to get one), 2-3 years practice",
-   "fields": [
-    "Pharmacy"
-   ],
-   "any": false,
-   "family": "Health Plan & Payer Operations",
-   "level": "Experienced",
-   "url": "https://mvphealthcare.wd5.myworkdayjobs.com/mvphealthcare/job/US-NY-Remote/Professional--Clinical-Pharmacist_JR100312",
-   "posted": "2026-12-23",
-   "added": "2026-12-29",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Manager, Clinical Quality Operations",
@@ -118,42 +371,7 @@
    "url": "https://ccsintervention.rec.pro.ukg.net/CCS1501CIOL/JobBoard/4a29e4fe-4801-496e-99cc-3d85dc34226b/OpportunityDetail?opportunityId=c4182497-1022-408e-8c7d-336f5b20397c",
    "posted": "2026-12-17",
    "added": "2026-12-29",
-   "featured": true
-  },
-  {
-   "title": "Case Manager, Patient Services",
-   "company": "PTC Therapeutics",
-   "where": "Remote",
-   "pay": "$84K-$106K",
-   "cred": "Dietitian license preferred; 3-5 years case management, rare disease experience required",
-   "fields": [
-    "Dietetics"
-   ],
-   "any": false,
-   "family": "Care Management",
-   "level": "Experienced",
-   "url": "https://ptcbio.wd5.myworkdayjobs.com/PTC_Careers/job/Remote-United-States/Case-Manager--Patient-Services_R3899",
-   "posted": "2026-12-22",
-   "added": "2026-12-29",
-   "featured": true
-  },
-  {
-   "title": "Regional Medical Science Liaison, Chesapeake",
-   "company": "BeOne Medicines",
-   "where": "DC and Baltimore, 60-70% travel",
-   "pay": "$179K-$229K",
-   "cred": "MD, DO, PharmD, NP or PA, 5-6 years, hematology/oncology experience",
-   "fields": [
-    "Physician / NP / PA",
-    "Pharmacy"
-   ],
-   "any": false,
-   "family": "Medical Affairs",
-   "level": "Experienced",
-   "url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/US-MD-Home-Office/Regional-Medical-Science-Liaison---Chesapeake-Region_R38871",
-   "posted": "2026-12-28",
-   "added": "2026-12-29",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Network Engagement Lead",
@@ -168,7 +386,7 @@
    "url": "https://ats.rippling.com/bamboo-health-careers/jobs/aab39b91-02f2-40e9-812a-a70ef37e266d",
    "posted": "2026-12-23",
    "added": "2026-12-29",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Senior Project Manager",
@@ -183,25 +401,7 @@
    "url": "https://job-boards.greenhouse.io/tailorcare2023/jobs/4737400006",
    "posted": "2026-12-22",
    "added": "2026-12-29",
-   "featured": true
-  },
-  {
-   "title": "Senior Manager, EAP Clinical Operations",
-   "company": "Health Advocate",
-   "where": "Remote",
-   "pay": "",
-   "cred": "LCSW, LPCC, LMFT or psychologist license, 7+ years, 2+ years supervising",
-   "fields": [
-    "Social Work",
-    "Mental Health"
-   ],
-   "any": false,
-   "family": "Behavioral Health & Recovery Programs",
-   "level": "Leadership",
-   "url": "https://languageline.wd5.myworkdayjobs.com/HAS_Careers/job/US-Remote/Senior-Manager--EAP-Clinical-Operations_R13795",
-   "posted": "2026-12-21",
-   "added": "2026-12-29",
-   "featured": true
+   "featured": false
   },
   {
    "title": "Clinical Reviewer, Physical Therapist",
@@ -221,57 +421,6 @@
    "featured": false
   },
   {
-   "title": "Utilization Review RN",
-   "company": "Ensemble Health Partners",
-   "where": "Remote",
-   "pay": "$69K-$103K",
-   "cred": "RN, compact license or willing to get one; acute care and review experience preferred",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Utilization-Review-RN_R051078",
-   "posted": "2026-12-24",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Learning & Development Program Manager",
-   "company": "Tempus",
-   "where": "Remote",
-   "pay": "$120K-$150K",
-   "cred": "No license required, 2+ years sales training, enablement or program management",
-   "fields": [],
-   "any": true,
-   "family": "Training & Instructional Design",
-   "level": "Experienced",
-   "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---USA/Commercial-Learning---Development-Program-Manager--Clinical-Account-Associate--CAA-_JR202601402",
-   "posted": "2026-12-28",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Senior Safety Associate",
-   "company": "NAMSA",
-   "where": "Remote",
-   "pay": "$69K-$134K",
-   "cred": "RN or life sciences degree, safety database experience; MD or PharmD with research also considered",
-   "fields": [
-    "Nursing",
-    "Physician / NP / PA",
-    "Pharmacy"
-   ],
-   "any": false,
-   "family": "Clinical Research",
-   "level": "Experienced",
-   "url": "https://namsa.wd5.myworkdayjobs.com/NAMSA/job/Remote-USA/Senior-Safety-Associate_R5632",
-   "posted": "2026-12-23",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
    "title": "VP, Medical Operations",
    "company": "MD Integrations",
    "where": "Remote",
@@ -286,73 +435,6 @@
    "level": "Leadership",
    "url": "https://ats.rippling.com/mdintegrations/jobs/24c2c7de-2288-49de-9b17-170ff4a39b50",
    "posted": "",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Sr. Medical Safety Specialist",
-   "company": "Medtronic",
-   "where": "Remote",
-   "pay": "$107K-$161K",
-   "cred": "Any active healthcare license, 4+ years in the operating room (2+ with an advanced degree)",
-   "fields": [],
-   "any": true,
-   "family": "Quality & Patient Safety",
-   "level": "Experienced",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Sr-Medical-Safety-Specialist_R83344-1",
-   "posted": "2026-12-21",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Associate Clinical Territory Manager, West Texas",
-   "company": "Cochlear",
-   "where": "Austin/San Antonio, TX, field, 60% travel",
-   "pay": "$79K-$83K + commission",
-   "cred": "Master's in audiology or AuD",
-   "fields": [
-    "Audiology"
-   ],
-   "any": false,
-   "family": "Sales & Account Management",
-   "level": "Entry",
-   "url": "https://cochlear.wd3.myworkdayjobs.com/Cochlear_Careers/job/United-States-of-America-Remote/Associate-Clinical-Territory-Manager_R-624258",
-   "posted": "2026-12-23",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Territory Sales Manager, Hearing Healthcare",
-   "company": "Cochlear",
-   "where": "Field: Atlanta, Philadelphia or Syracuse",
-   "pay": "$90K-$100K + commission",
-   "cred": "Device sales, clinical competency certificate or hearing healthcare experience, plus 2 years sales planning",
-   "fields": [
-    "Audiology",
-    "SLP"
-   ],
-   "any": false,
-   "family": "Sales & Account Management",
-   "level": "Experienced",
-   "url": "https://cochlear.wd3.myworkdayjobs.com/Cochlear_Careers/job/United-States-of-America-Remote/Territory-Sales-Manager---Hearing-Healthcare---Atalanta-Philadelphia-Syracuse_R-624649-1",
-   "posted": "2026-12-23",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Clinical Applications Specialist, Contrast Media",
-   "company": "GE HealthCare",
-   "where": "Remote, Northeast, 90% travel",
-   "pay": "$100K-$150K",
-   "cred": "Imaging certification, 4+ years, contrast injector experience",
-   "fields": [
-    "Radiology"
-   ],
-   "any": false,
-   "family": "Clinical Specialist & Device Education",
-   "level": "Experienced",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Clinical-Applications-Specialist--Contrast-Media-Delivery-Solutions_R4051151",
-   "posted": "2026-12-23",
    "added": "2026-12-29",
    "featured": false
   },
@@ -408,57 +490,6 @@
    "featured": false
   },
   {
-   "title": "Field Applications Specialist, Core Lab",
-   "company": "Roche",
-   "where": "NY, NJ and PA, field",
-   "pay": "$77K-$142K",
-   "cred": "3 years in a clinical lab, MLT or MLS preferred",
-   "fields": [
-    "Lab Science"
-   ],
-   "any": false,
-   "family": "Clinical Specialist & Device Education",
-   "level": "Experienced",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/New-Jersey/Field-Applications-Specialist-Core-Lab-NY-NJ-PA_202612-131949-1",
-   "posted": "2026-12-17",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Laboratory Workflow & Automation Consultant",
-   "company": "Roche",
-   "where": "Remote, 75% travel",
-   "pay": "$99K-$183K",
-   "cred": "3+ years consulting or process work, 5+ years in healthcare or diagnostics, MLT or MLS preferred",
-   "fields": [
-    "Lab Science"
-   ],
-   "any": false,
-   "family": "Consulting & Change Management",
-   "level": "Experienced",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/United-States-of-America/Laboratory-Workflow---Automation-Consultant_202612-131641",
-   "posted": "2026-12-18",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Clinical Pharmacist, Medicaid Prior Authorization",
-   "company": "CVS Health",
-   "where": "Remote, TX or AZ license",
-   "pay": "$105K-$176K",
-   "cred": "Texas or Arizona pharmacist license, 3+ years or managed care residency",
-   "fields": [
-    "Pharmacy"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Texas/Clinical-Pharmacist---Medicaid-Prior-Authorization_R1129911",
-   "posted": "2026-12-23",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
    "title": "Associate Director, Medical",
    "company": "EVERSANA INTOUCH",
    "where": "Remote, select states",
@@ -477,23 +508,6 @@
    "featured": false
   },
   {
-   "title": "Director, Pharmacy, PBM & Operations",
-   "company": "Progyny",
-   "where": "Remote",
-   "pay": "$155K-$170K",
-   "cred": "Pharmacist license, 10+ years including 3+ in leadership",
-   "fields": [
-    "Pharmacy"
-   ],
-   "any": false,
-   "family": "Health Plan & Payer Operations",
-   "level": "Leadership",
-   "url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/Remote/Director--Pharmacy---PBM---Operations_JR101189",
-   "posted": "2026-12-22",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
    "title": "Behavioral Health Utilization Management Clinician",
    "company": "MetroPlusHealth",
    "where": "Remote, NY",
@@ -508,21 +522,6 @@
    "level": "Experienced",
    "url": "https://www.metroplusjobs.org/job/3491/behavioral-health-utilization-management-clinician-behavioral-health-new-york-ny-te0248/",
    "posted": "",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Senior Clinical Research Manager",
-   "company": "BeOne Medicines",
-   "where": "Remote",
-   "pay": "$136K-$181K",
-   "cred": "No license required, healthcare or science degree, 7+ years pharma or CRO",
-   "fields": [],
-   "any": true,
-   "family": "Clinical Research",
-   "level": "Experienced",
-   "url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Remote-US/Senior-Clinical-Research-Manager_R38721",
-   "posted": "2026-12-22",
    "added": "2026-12-29",
    "featured": false
   },
@@ -673,24 +672,6 @@
    "featured": false
   },
   {
-   "title": "Quality Improvement Auditor (Clinical)",
-   "company": "Centene",
-   "where": "Remote",
-   "pay": "$56K-$101K",
-   "cred": "Georgia compact RN or Georgia LCSW license, 3+ years",
-   "fields": [
-    "Nursing",
-    "Social Work"
-   ],
-   "any": false,
-   "family": "Quality & Patient Safety",
-   "level": "Experienced",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-GA/Quality-Improvement-Auditor--Clinical-_1671829",
-   "posted": "2026-12-17",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
    "title": "Associate Director, Customer Success",
    "company": "Spring Health",
    "where": "Remote, 30-50% travel",
@@ -751,72 +732,6 @@
    "featured": false
   },
   {
-   "title": "Field Training Audiologist (Minneapolis, MN)",
-   "company": "GN Hearing",
-   "where": "Minneapolis, MN, field, up to 75% travel",
-   "pay": "$90K-$100K",
-   "cred": "State audiology license, AuD or PhD, hearing aid fitting experience",
-   "fields": [
-    "Audiology"
-   ],
-   "any": false,
-   "family": "Clinical Specialist & Device Education",
-   "level": "Experienced",
-   "url": "https://gn.wd3.myworkdayjobs.com/GN-Careers/job/MN-Shakopee/Field-Training-Audiologist--MPLS-_R31058-1",
-   "posted": "2026-12-18",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Field Training Audiologist (Charlotte, NC)",
-   "company": "GN Hearing",
-   "where": "Charlotte, NC, field, up to 75% travel",
-   "pay": "$90K-$100K",
-   "cred": "State audiology license, AuD or PhD, hearing aid fitting experience",
-   "fields": [
-    "Audiology"
-   ],
-   "any": false,
-   "family": "Clinical Specialist & Device Education",
-   "level": "Experienced",
-   "url": "https://gn.wd3.myworkdayjobs.com/GN-Careers/job/MN-Shakopee/Field-Training-Audiologist--Charlotte--NC-_R31060-1",
-   "posted": "2026-12-18",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Field Training Audiologist (Dallas, TX)",
-   "company": "GN Hearing",
-   "where": "Dallas, TX, field, up to 75% travel",
-   "pay": "$90K-$100K",
-   "cred": "State audiology license, AuD or PhD, hearing aid fitting experience",
-   "fields": [
-    "Audiology"
-   ],
-   "any": false,
-   "family": "Clinical Specialist & Device Education",
-   "level": "Experienced",
-   "url": "https://gn.wd3.myworkdayjobs.com/GN-Careers/job/MN-Shakopee/Field-Training-Audiologist--Dallas--TX-_R31062-2",
-   "posted": "2026-12-18",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Principal Program Manager, Medicare Stars & Provider Quality",
-   "company": "Lumeris",
-   "where": "Remote",
-   "pay": "$98K-$132K",
-   "cred": "No license required, 8+ years health plan quality, NCQA knowledge",
-   "fields": [],
-   "any": true,
-   "family": "Project & Program Management",
-   "level": "Experienced",
-   "url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Remote-USA/Principal-Program-Manager--Medicare-Stars---Provider-Quality_R0007124",
-   "posted": "2026-12-22",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
    "title": "Clinical Specialist, Physical Therapist",
    "company": "Trexo Robotics",
    "where": "Los Angeles, CA, 50% travel in the state",
@@ -830,23 +745,6 @@
    "level": "Experienced",
    "url": "https://jobs.ashbyhq.com/Trexo%20Robotics/d49ab14c-1045-4222-b2ac-8740caf0cb3c",
    "posted": "",
-   "added": "2026-12-29",
-   "featured": false
-  },
-  {
-   "title": "Lead Clinical Reviewer, Nurse",
-   "company": "Evolent",
-   "where": "Remote",
-   "pay": "",
-   "cred": "RN license; HEDIS and NCQA knowledge preferred",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Lead-Clinical-Reviewer--Nurse_JR-917200",
-   "posted": "2026-12-29",
    "added": "2026-12-29",
    "featured": false
   },
@@ -940,23 +838,6 @@
    "featured": false
   },
   {
-   "title": "Senior Medical Claims Consultant",
-   "company": "The Hanover",
-   "where": "Remote",
-   "pay": "$82K-$100K",
-   "cred": "RN, 5+ years clinical",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://jobs.dayforcehcm.com/en-US/thg/CLAIMS/jobs/49684",
-   "posted": "",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Clinical AI Lead",
    "company": "Talkiatry",
    "where": "Remote",
@@ -1015,23 +896,6 @@
    "family": "Project & Program Management",
    "level": "Experienced",
    "url": "https://jobs.ashbyhq.com/latent/01879991-18a8-4278-9c26-459d1aee94f9",
-   "posted": "",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Reviewing Medical Director, Medicare",
-   "company": "Humana",
-   "where": "Remote",
-   "pay": "$224K-$313K",
-   "cred": "MD or DO, board certified",
-   "fields": [
-    "Physician / NP / PA"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Leadership",
-   "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Reviewing-MD--National-OP-Medicare_R-438975",
    "posted": "",
    "added": "2026-12-23",
    "featured": false
@@ -1155,21 +1019,6 @@
    "level": "Experienced",
    "url": "https://ibwsjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2534658",
    "posted": "2026-12-14",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Clinical Rehab Liaison",
-   "company": "Encompass Health",
-   "where": "Nashville, TN",
-   "pay": "",
-   "cred": "Clinical license required, referral development and patient assessments in a territory",
-   "fields": [],
-   "any": true,
-   "family": "Clinical Liaison & Referral Development",
-   "level": "Experienced",
-   "url": "https://ibwsjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2533209",
-   "posted": "2026-12-10",
    "added": "2026-12-23",
    "featured": false
   },
@@ -1341,21 +1190,6 @@
    "featured": false
   },
   {
-   "title": "Operations Support and Strategy Manager",
-   "company": "WelbeHealth",
-   "where": "Remote, California residents only, travel",
-   "pay": "",
-   "cred": "No license required, 4+ years healthcare project and process improvement, Lean Six Sigma desired",
-   "fields": [],
-   "any": true,
-   "family": "Consulting & Change Management",
-   "level": "Experienced",
-   "url": "https://job-boards.greenhouse.io/welbehealth/jobs/8993227002",
-   "posted": "2026-12-18",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Oracle Health Clinical Optimization Lead",
    "company": "Impact Advisors",
    "where": "Remote, travel",
@@ -1477,24 +1311,6 @@
    "featured": false
   },
   {
-   "title": "Clinical Documentation Specialist",
-   "company": "Guidehouse",
-   "where": "Remote",
-   "pay": "$61K-$101K",
-   "cred": "RN, MD or CCS, 2+ years CDI experience, 4+ years inpatient patient care",
-   "fields": [
-    "Nursing",
-    "Physician / NP / PA"
-   ],
-   "any": false,
-   "family": "Documentation & Revenue Integrity",
-   "level": "Experienced",
-   "url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/US---Remote-Any-location/Clinical-Documentation-Specialist_47473",
-   "posted": "2026-12-22",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Outpatient Clinical Documentation Integrity Client Success Manager",
    "company": "UASI",
    "where": "Remote",
@@ -1508,21 +1324,6 @@
    "level": "Experienced",
    "url": "https://job-boards.greenhouse.io/uasi/jobs/5510471008",
    "posted": "2026-12-14",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "National Clinical Vent Review Analyst",
-   "company": "AdaptHealth",
-   "where": "Remote",
-   "pay": "",
-   "cred": "Licensed clinical professional, reviews ventilator documentation and insurance coverage",
-   "fields": [],
-   "any": true,
-   "family": "Health Data & Analytics",
-   "level": "Experienced",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751480",
-   "posted": "2026-12-22",
    "added": "2026-12-23",
    "featured": false
   },
@@ -1553,23 +1354,6 @@
    "level": "Experienced",
    "url": "https://job-boards.greenhouse.io/daymarkhealth/jobs/5505878008",
    "posted": "2026-12-15",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Clinical Adoption Consultant, Hospital Patient Monitoring",
-   "company": "Philips",
-   "where": "Remote, travel",
-   "pay": "$90K-$160K",
-   "cred": "BSN and current nursing license, 5+ years clinical experience, 75% overnight travel",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Implementation",
-   "level": "Experienced",
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/United-States-of-America---Remote-Based-United-States/Clinical-Adoption-Consultant--Hospital-Patient-Monitoring--Remote-based---National-travel-_595163",
-   "posted": "2026-12-11",
    "added": "2026-12-23",
    "featured": false
   },
@@ -1605,23 +1389,6 @@
    "level": "Experienced",
    "url": "https://uniphar.wd3.myworkdayjobs.com/en-US/uniphar_external_careers/job/US---Remote/Experienced-Medical-Information-Specialist-RN-RPH_JR-0000009290",
    "posted": "2026-12-23",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Clinical Pharmacy Manager",
-   "company": "Health Care Service Corporation",
-   "where": "Remote",
-   "pay": "$102K-$184K",
-   "cred": "Registered Pharmacist license, Medicare Part D pharmacy program management experience",
-   "fields": [
-    "Pharmacy"
-   ],
-   "any": false,
-   "family": "Health Plan & Payer Operations",
-   "level": "Experienced",
-   "url": "https://careers.hcsc.com/job/remote/clinical-pharmacy-manager-work-from-home/43046/104759416672",
-   "posted": "2026-12-19",
    "added": "2026-12-23",
    "featured": false
   },
@@ -1671,24 +1438,6 @@
    "level": "Entry",
    "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4736668006",
    "posted": "2026-12-21",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Clinical Quality Improvement Specialist",
-   "company": "Northwell Health",
-   "where": "New York, NY",
-   "pay": "",
-   "cred": "BSN and New York RN, NP or PA license, 1 to 3 years clinical experience",
-   "fields": [
-    "Nursing",
-    "Physician / NP / PA"
-   ],
-   "any": false,
-   "family": "Quality & Patient Safety",
-   "level": "Experienced",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202999",
-   "posted": "2026-12-23",
    "added": "2026-12-23",
    "featured": false
   },
@@ -1759,23 +1508,6 @@
    "featured": false
   },
   {
-   "title": "Manager, Utilization Management",
-   "company": "MultiCare Health System",
-   "where": "Remote",
-   "pay": "$163K-$225K",
-   "cred": "Washington or multistate RN license, 5 years nursing with utilization management, 3 years as lead",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Leadership",
-   "url": "https://multicare.wd1.myworkdayjobs.com/en-US/multicare/job/Remote-USA/Manager-Utilization-Management_JR85562",
-   "posted": "2026-12-14",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Corporate Medical Director, Grievance and Appeals",
    "company": "Humana",
    "where": "Remote",
@@ -1789,23 +1521,6 @@
    "level": "Experienced",
    "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Corporate-MD-Grievance---Appeals_R-438879",
    "posted": "2026-12-10",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Clinical Quality Auditor",
-   "company": "Humana",
-   "where": "Remote",
-   "pay": "$71K-$98K",
-   "cred": "RN license, medical record auditing experience",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Clinical-Quality-Auditor_R-438228",
-   "posted": "2026-12-23",
    "added": "2026-12-23",
    "featured": false
   },
@@ -1827,23 +1542,6 @@
    "featured": false
   },
   {
-   "title": "Medical Reviewer II",
-   "company": "Palmetto GBA",
-   "where": "Remote",
-   "pay": "",
-   "cred": "RN license, nursing school graduate, 2 years clinical experience, US citizen",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Entry",
-   "url": "https://ourhrconnect.wd501.myworkdayjobs.com/PalmettoGBA/job/WH-Alabama/Medical-Reviewer-II---Palmetto-GBA_R1053536",
-   "posted": "2026-12-23",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Medical Director, Utilization Review",
    "company": "Community Health Systems",
    "where": "Remote",
@@ -1856,23 +1554,6 @@
    "family": "Utilization Review",
    "level": "Leadership",
    "url": "https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/174223",
-   "posted": "2026-12-19",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Authorization Management Clinical Reviewer",
-   "company": "WellSky",
-   "where": "Remote",
-   "pay": "",
-   "cred": "Active RN license, 2 years acute nursing, 1-2 years hospital utilization management",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://wellsky.wd1.myworkdayjobs.com/wellskycareers/job/Remote/Authorization-Management-Clinical-Reviewer_JR5474-1",
    "posted": "2026-12-19",
    "added": "2026-12-23",
    "featured": false
@@ -1991,23 +1672,6 @@
    "featured": false
   },
   {
-   "title": "Senior Implementation Manager",
-   "company": "SmithRx",
-   "where": "Remote",
-   "pay": "",
-   "cred": "No license required, 8 to 12 years professional experience, healthcare or pharmacy experience strongly preferred",
-   "fields": [
-    "Pharmacy"
-   ],
-   "any": true,
-   "family": "Implementation",
-   "level": "Experienced",
-   "url": "https://job-boards.greenhouse.io/smithrx/jobs/8959114002",
-   "posted": "2026-11-23",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Radiation Oncology SME Project Manager",
    "company": "Prometheus Federal Services",
    "where": "Remote",
@@ -2051,24 +1715,6 @@
    "level": "Experienced",
    "url": "https://myihi.rec.pro.ukg.net/INS1501INSF/JobBoard/e54d2fc3-40de-4618-b8e1-09db2fbbc1a3/OpportunityDetail?opportunityId=dea55331-b804-44d1-a3c1-ef29d8de3cfb",
    "posted": "2026-12-01",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Clinical Intelligence Quality Specialist",
-   "company": "Post Acute Analytics",
-   "where": "Remote",
-   "pay": "",
-   "cred": "Licensed nurse, OT or PT",
-   "fields": [
-    "PT",
-    "OT"
-   ],
-   "any": false,
-   "family": "Quality & Patient Safety",
-   "level": "Experienced",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751622",
-   "posted": "",
    "added": "2026-12-23",
    "featured": false
   },
@@ -2170,40 +1816,6 @@
    "family": "Clinical Operations",
    "level": "Experienced",
    "url": "https://jobs.ashbyhq.com/gravie/69d11679-210a-4b28-9b58-f379e4725ffe",
-   "posted": "",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Utilization Review Clinician, Behavioral Health",
-   "company": "Centene",
-   "where": "Remote, MO",
-   "pay": "",
-   "cred": "LCSW, LPC, LMFT or RN",
-   "fields": [
-    "Nursing",
-    "Social Work",
-    "Mental Health"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Experienced",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Utilization-Review-Clinician---Behavioral-Health_1668092",
-   "posted": "",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Principal, Clinical Sales",
-   "company": "Spring Health",
-   "where": "Remote",
-   "pay": "",
-   "cred": "Licensed clinician, master's, 5+ years",
-   "fields": [],
-   "any": true,
-   "family": "Sales & Account Management",
-   "level": "Experienced",
-   "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/2760111d-65c4-4e48-894e-e5271f8bf919",
    "posted": "",
    "added": "2026-12-23",
    "featured": false
@@ -2314,25 +1926,6 @@
    "featured": false
   },
   {
-   "title": "Quality Manager",
-   "company": "Ascension",
-   "where": "Remote",
-   "pay": "",
-   "cred": "RN, OTR or PT preferred",
-   "fields": [
-    "Nursing",
-    "PT",
-    "OT"
-   ],
-   "any": false,
-   "family": "Quality & Patient Safety",
-   "level": "Experienced",
-   "url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45684",
-   "posted": "2026-12-22",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
    "title": "Physical Therapist, Clinical AI Evaluation (contract)",
    "company": "Volga Partners",
    "where": "Remote",
@@ -2361,21 +1954,6 @@
    "level": "Experienced",
    "url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44578",
    "posted": "2026-12-18",
-   "added": "2026-12-23",
-   "featured": false
-  },
-  {
-   "title": "Project Manager",
-   "company": "Northwell Health",
-   "where": "New York, hybrid (Brooklyn)",
-   "pay": "",
-   "cred": "No license required, bachelor's and 1 to 3 years experience",
-   "fields": [],
-   "any": true,
-   "family": "Project & Program Management",
-   "level": "Entry",
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201249",
-   "posted": "2026-12-21",
    "added": "2026-12-23",
    "featured": false
   },
@@ -2548,23 +2126,6 @@
    "featured": false
   },
   {
-   "title": "Medical Director, Clinical Program Design",
-   "company": "Wheel",
-   "where": "Remote",
-   "pay": "$250K-$290K + 15% bonus",
-   "cred": "Board certified FM, IM or EM; multi-state license; telehealth leadership",
-   "fields": [
-    "Physician"
-   ],
-   "any": false,
-   "family": "UX Research & Design",
-   "level": "Leadership",
-   "url": "https://jobs.ashbyhq.com/wheel/8cabd472-8032-474b-bc04-02b460d0ef92",
-   "posted": "2026-08-12",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
    "title": "Member of Clinical Staff, Life Sciences",
    "company": "Abridge",
    "where": "San Francisco, hybrid",
@@ -2686,23 +2247,6 @@
    "level": "Entry",
    "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4755919005",
    "posted": "2026-11-18",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
-   "title": "Clinical Lab Scientist II",
-   "company": "Natera",
-   "where": "San Carlos, CA, onsite",
-   "pay": "$56.34-$65/hr",
-   "cred": "2-4 years as a medical technologist",
-   "fields": [
-    "Lab Science"
-   ],
-   "any": false,
-   "family": "Clinical Operations",
-   "level": "Experienced",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6241563004",
-   "posted": "2026-11-04",
    "added": "2026-12-16",
    "featured": false
   },
@@ -2992,23 +2536,6 @@
    "featured": false
   },
   {
-   "title": "Sr. Partnership Manager, Fertility",
-   "company": "Fuze Health",
-   "where": "Remote, NY/NJ/CT",
-   "pay": "$140K-$175K + commission",
-   "cred": "Clinical or scientific background (nursing, embryology, REI) preferred",
-   "fields": [
-    "Nursing"
-   ],
-   "any": true,
-   "family": "Provider Relations & Partnerships",
-   "level": "Experienced",
-   "url": "https://fuze.wd1.myworkdayjobs.com/FuzeHealthCareerSite/job/Remote---New-York/Sr-Partnership-Manager--Fertility_R201280",
-   "posted": "",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
    "title": "Clinical Product Consultant",
    "company": "Hinge Health",
    "where": "San Francisco, hybrid",
@@ -3074,38 +2601,6 @@
    "family": "Clinical Informatics & AI",
    "level": "Experienced",
    "url": "https://job-boards.greenhouse.io/butterflynetwork/jobs/8214321003",
-   "posted": "",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
-   "title": "Manager, Program Accreditation Strategy",
-   "company": "Oscar Health",
-   "where": "New York, hybrid",
-   "pay": "$111.8K-$146.7K",
-   "cred": "4+ years health plan UM, quality or compliance; 2+ years NCQA; nursing degree a plus",
-   "fields": [
-    "Nursing"
-   ],
-   "any": true,
-   "family": "Compliance & Accreditation",
-   "level": "Experienced",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8414715",
-   "posted": "2026-11-24",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
-   "title": "Informatics Manager, Quality HEDIS",
-   "company": "CVS Health",
-   "where": "Remote",
-   "pay": "$54.3K-$145.9K",
-   "cred": "HEDIS/quality experience preferred; SQL or Python required",
-   "fields": [],
-   "any": true,
-   "family": "Population Health & Value-Based Care",
-   "level": "Experienced",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/LA---Work-from-home/Informatics-Manager-Quality-HEDIS_R1054674",
    "posted": "",
    "added": "2026-12-16",
    "featured": false
@@ -3318,24 +2813,6 @@
    "featured": false
   },
   {
-   "title": "Care Manager, Behavioral Health",
-   "company": "Horizon BCBSNJ",
-   "where": "Remote, NJ",
-   "pay": "$71K-$94K",
-   "cred": "RN, or a degree in social work or behavioral science",
-   "fields": [
-    "Nursing",
-    "Social Work"
-   ],
-   "any": false,
-   "family": "Care Management",
-   "level": "Experienced",
-   "url": "https://bcbsnj.wd5.myworkdayjobs.com/hc/job/Hopewell-NJ---Remote/Care-Manager-I--Specialty-Programs--Behavioral-Health-_2026-0801",
-   "posted": "",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
    "title": "Clinical Success Director",
    "company": "Abridge",
    "where": "Remote",
@@ -3403,108 +2880,6 @@
    "featured": false
   },
   {
-   "title": "Medical Director (Utilization Management)",
-   "company": "WellSky",
-   "where": "Remote",
-   "pay": "",
-   "cred": "MD or DO, 6-8 years experience",
-   "fields": [
-    "Physician"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Leadership",
-   "url": "https://wellsky.wd1.myworkdayjobs.com/WellSkyCareers/job/Remote---US/Medical-Director--Utilization-Management-_JR5310",
-   "posted": "2026-12-03",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Manager, Utilization Management",
-   "company": "Centene",
-   "where": "Remote",
-   "pay": "$87K-$161K",
-   "cred": "RN, 5+ years experience",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Utilization Review",
-   "level": "Leadership",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-SC/Manager--Utilization-Management_1678610",
-   "posted": "2026-12-07",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Field Case Manager",
-   "company": "Sedgwick",
-   "where": "Remote, NJ (field)",
-   "pay": "$85K-$88K",
-   "cred": "RN license",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Care Management",
-   "level": "Experienced",
-   "url": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Telecommuter-NJ/Field-Case-Manager_R78535",
-   "posted": "2026-12-03",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Manager, Social Work Case Management – Complex Care",
-   "company": "Devoted",
-   "where": "Remote",
-   "pay": "$73K-$110K",
-   "cred": "LMSW or higher, 3+ years case management",
-   "fields": [
-    "Social Work"
-   ],
-   "any": false,
-   "family": "Care Management",
-   "level": "Experienced",
-   "url": "https://devoted.wd1.myworkdayjobs.com/Devoted/job/Remote-USA/Manager--Social-Work-Case-Management---Complex-Care_R3946",
-   "posted": "2026-11-30",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "RN, Care Navigation",
-   "company": "Chamber",
-   "where": "Remote",
-   "pay": "",
-   "cred": "Compact RN, 3+ years",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Care Management",
-   "level": "Experienced",
-   "url": "https://jobs.ashbyhq.com/chambercardio/a6ebdf7a-5d9e-469a-8d6b-7edd99dae652",
-   "posted": "2026-12-03",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Medical Director, Population Health & Clinical Governance - Remote",
-   "company": "Sharecare",
-   "where": "Remote",
-   "pay": "",
-   "cred": "MD or DO, board certified",
-   "fields": [
-    "Physician"
-   ],
-   "any": false,
-   "family": "Care Management",
-   "level": "Leadership",
-   "url": "https://sharecare.wd1.myworkdayjobs.com/Sharecare_Careers/job/Remote/Medical-Director--Population-Health---Clinical-Governance---Remote_R-102088",
-   "posted": "2026-12-02",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
    "title": "Lead Caregiver Coach",
    "company": "Equip",
    "where": "Remote",
@@ -3518,23 +2893,6 @@
    "level": "Experienced",
    "url": "https://jobs.ashbyhq.com/equip/d614debd-cd0d-4e78-ac20-3e563510797d",
    "posted": "2026-12-07",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Clinical Documentation Integrity Supervisor",
-   "company": "Ensemble",
-   "where": "Remote",
-   "pay": "$89K-$134K",
-   "cred": "RN, 2+ years CDI",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Documentation & Revenue Integrity",
-   "level": "Experienced",
-   "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Clinical-Documentation-Integrity-Supervisor_R053149",
-   "posted": "2026-12-04",
    "added": "2026-12-09",
    "featured": false
   },
@@ -3556,23 +2914,6 @@
    "featured": false
   },
   {
-   "title": "Senior Clinical Pharmacist Customer Success",
-   "company": "Humana",
-   "where": "Remote",
-   "pay": "$126K-$174K",
-   "cred": "PharmD, 5+ years",
-   "fields": [
-    "Pharmacy"
-   ],
-   "any": false,
-   "family": "Customer Success",
-   "level": "Experienced",
-   "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Florida/Senior-Clinical-Pharmacist-Customer-Success_R-438305",
-   "posted": "2026-11-30",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
    "title": "Operations Business Lead - Clinical Research",
    "company": "Privia",
    "where": "Remote",
@@ -3584,56 +2925,6 @@
    "level": "Experienced",
    "url": "https://jobs.smartrecruiters.com/PriviaHealth/744000164636957",
    "posted": "2026-12-01",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Software Implementation Consultant II, Senior Living",
-   "company": "PointClickCare",
-   "where": "Remote",
-   "pay": "$101.3K-$126.6K",
-   "cred": "Clinical background an asset; EHR implementation",
-   "fields": [],
-   "any": true,
-   "family": "Implementation",
-   "level": "Experienced",
-   "url": "https://jobs.lever.co/pointclickcare/a7bbd56c-c85d-46d7-81b5-f07ca76ecedc",
-   "posted": "",
-   "added": "2026-12-16",
-   "featured": false
-  },
-  {
-   "title": "CDI Specialist",
-   "company": "Guidehouse",
-   "where": "Remote",
-   "pay": "$68K-$113K",
-   "cred": "RN or MD, 4+ years",
-   "fields": [
-    "Nursing",
-    "Physician"
-   ],
-   "any": false,
-   "family": "Documentation & Revenue Integrity",
-   "level": "Experienced",
-   "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/CDI-Specialist_47140",
-   "posted": "2026-12-04",
-   "added": "2026-12-09",
-   "featured": false
-  },
-  {
-   "title": "Perinatal Patient Safety Nurse - RN - Full-time - Days",
-   "company": "NewYork-Presbyterian",
-   "where": "Brooklyn",
-   "pay": "$134K-$181K",
-   "cred": "NY RN, 5+ years in a specialty",
-   "fields": [
-    "Nursing"
-   ],
-   "any": false,
-   "family": "Quality & Patient Safety",
-   "level": "Experienced",
-   "url": "https://nyp.wd1.myworkdayjobs.com/nypcareers/job/NYPBrooklyn-Methodist-Hospital/Perinatal-Patient-Safety-Nurse---RN---Full-time---Days_00891380",
-   "posted": "2026-12-03",
    "added": "2026-12-09",
    "featured": false
   }
